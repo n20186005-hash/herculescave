@@ -16,4 +16,10 @@ The page links the ministry ticket platform with its four admission categories, 
 
 All five synthetic photo fallbacks were removed. The original vector motif is clearly labelled in all locales as a non-documentary illustration; it is not a photo or site plan. See IMAGE-SOURCES.md. The guide discloses actual GA/Maps loading and independent Cloudflare hosting/possible analytics in translated information pages. It does not promise a consent control or legal compliance.
 
+## Topic guides
+
+35 independent long-tail subjects live in `src/data/topics.ts` with a shared slug across locales; content is in `src/content/topics.{ar,en,fr,es}.ts` and shared UI labels in `src/content/topic-ui.ts`. `src/components/TopicPage.astro` renders breadcrumbs, visible FAQ, related links and WebPage/BreadcrumbList/FAQPage JSON-LD; `TopicLinks.astro` and `QuickLinks.astro` provide the homepage cluster and mobile-first entry points. Routes are the four `[topic].astro` files under `src/pages/` and each language folder.
+
+All 35 subjects are published in all four locales — Arabic (root paths), English (`/en/`), French (`/fr/`) and Spanish (`/es/`) — giving 140 topic pages. A language is generated only when its content exists, so hreflang and sitemap alternates never point to a missing page. Translations keep the same fact-softening rule: official admission categories (30/10 DH for Moroccan/resident adults and children 7–13, 80/40 DH for foreign adults and children 7–13), published hours 09:00–17:00 and the dated Maps discrepancy are the only firm claims; taxi fares, bus numbers, parking, step-free access, photography rules and nearby businesses are marked as unverified rather than asserted. No AggregateRating, unverified price, timetable or facility is published in structured data.
+
 Local checks do not establish publication or production acceptance. See BUILD-NOTICE.md.

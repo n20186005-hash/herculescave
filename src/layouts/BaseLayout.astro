@@ -4,29 +4,48 @@ import type { Locale } from '../i18n';
 import { locales, htmlLang, ogLocale, dir as dirMap, langLabel, basePath, buildAlternates } from '../i18n';
 import { content } from '../content/text';
 import { visitor } from '../content/visitor';
-import { buildAttractionSchema, buildFaqSchema } from '../lib/schema';
+import { topicUi } from '../content/topic-ui';
+import { buildAttractionSchema, buildFaqSchema, buildWebSiteSchema } from '../lib/schema';
 import { siteNames } from '../data/site';
 
 interface Props {
   locale: Locale;
-  pageKind?: "home" | "information" | "error";
+  pageKind?: "home" | "information" | "error" | "topic";
+  title?: string;
+  description?: string;
+  canonicalPath?: string;
+  alternates?: { hreflang: string; href: string }[];
+  schemas?: unknown[];
+  langLinks?: Record<string, string>;
 }
 
-const { locale, pageKind = "home" } = Astro.props;
+const {
+  locale,
+  pageKind = "home",
+  title,
+  description,
+  canonicalPath,
+  alternates: alternatesProp,
+  schemas = [],
+  langLinks
+} = Astro.props;
 const c = content[locale];
 const v = visitor[locale];
-const pageTitle = pageKind === "home" ? c.htmlTitle : (pageKind === "error" ? v.errorTitle : v.legalTitle);
-const pageDescription = pageKind === "home" ? c.metaDescription : (pageKind === "error" ? v.errorBody : v.terms);
+const ui = topicUi[locale];
+const isTopic = pageKind === "topic";
+const pageTitle = isTopic ? (title ?? c.htmlTitle) : (pageKind === "home" ? c.htmlTitle : (pageKind === "error" ? v.errorTitle : v.legalTitle));
+const pageDescription = isTopic ? (description ?? c.metaDescription) : (pageKind === "home" ? c.metaDescription : (pageKind === "error" ? v.errorBody : v.terms));
 
 const siteUrl = (Astro.site?.toString().replace(/\/$/, '')) || 'https://herculescave.com';
 const path = basePath(locale);
-const canonical = pageKind === "error" ? undefined : `${siteUrl}${Astro.url.pathname}`;
+const canonical = pageKind === "error" ? undefined : (isTopic && canonicalPath ? `${siteUrl}${canonicalPath}` : `${siteUrl}${Astro.url.pathname}`);
 const heroImage = `${siteUrl}/images/coastal-illustration.svg`;
 
-const alternates = pageKind === "error" ? [] : buildAlternates(siteUrl).map(a => ({...a, href: pageKind === "information" ? a.href + "information/" : a.href}));
+const alternates = pageKind === "error" ? [] : (isTopic ? (alternatesProp ?? []) : buildAlternates(siteUrl).map(a => ({...a, href: pageKind === "information" ? a.href + "information/" : a.href})));
 
 const attractionLd = buildAttractionSchema({ locale, canonical: canonical || "", heroImage, description: c.metaDescription });
 const faqLd = buildFaqSchema(c.faqs);
+const websiteLd = buildWebSiteSchema({ site: siteUrl, locale, name: siteNames[locale], url: `${siteUrl}${path}` });
 ---
 
 <!doctype html>
@@ -40,7 +59,7 @@ const faqLd = buildFaqSchema(c.faqs);
     {canonical && <link rel="canonical" href={canonical} />}
     <meta name="robots" content={pageKind === "error" ? "noindex,nofollow" : "index,follow,max-image-preview:large"} />
     {alternates.map((a) => <link rel="alternate" hreflang={a.hreflang} href={a.href} />)}
-    <meta property="og:type" content="website" />
+    <meta property="og:type" content={isTopic ? "article" : "website"} />
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={pageDescription} />
     <meta property="og:image" content={heroImage} />
@@ -67,6 +86,8 @@ const faqLd = buildFaqSchema(c.faqs);
     </script>
     {pageKind === "home" && <script is:inline type="application/ld+json" set:html={JSON.stringify(attractionLd)}></script>}
     {pageKind === "home" && <script is:inline type="application/ld+json" set:html={JSON.stringify(faqLd)}></script>}
+    <script is:inline type="application/ld+json" set:html={JSON.stringify(websiteLd)}></script>
+    {isTopic && schemas.map((schema) => <script is:inline type="application/ld+json" set:html={JSON.stringify(schema)}></script>)}
   </head>
   <body>
     <header class="fixed inset-x-0 top-0 z-50 border-b border-white/10 bg-[#071617]/80 backdrop-blur-xl">
@@ -87,7 +108,7 @@ const faqLd = buildFaqSchema(c.faqs);
           <div class="language-switch flex items-center gap-1 text-xs">
             {locales.map((l) => (
               <a
-                href={`${siteUrl}${basePath(l)}`}
+                href={langLinks?.[l] ?? `${siteUrl}${basePath(l)}`}
                 hreflang={l}
                 lang={l}
                 class={`rounded-full px-2 py-1 ${l === locale ? 'bg-white/15 text-white' : 'text-white/55 hover:text-white'}`}
@@ -107,6 +128,7 @@ const faqLd = buildFaqSchema(c.faqs);
       <div class="section-shell flex flex-col gap-5 text-sm text-white/50 md:flex-row md:items-center md:justify-between">
         <div class="flex items-center gap-3"><img src="/icons/favicon.svg" alt="" class="h-8 w-8" /><span>{c.footerBrand}</span></div>
         <div class="flex flex-wrap gap-4">
+          <a href={`${path}#guides`} class="hover:text-white">{ui.guides}</a>
           {c.footerLegal.map((f) => <a href={f.href} class="hover:text-white">{f.label}</a>)}
         </div>
         <p>{c.footerDisclaimer}</p>

@@ -1,0 +1,175 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+import type { Locale } from '../i18n';
+import { basePath } from '../i18n';
+import { content } from '../content/text';
+import { visitor } from '../content/visitor';
+import { topicUi } from '../content/topic-ui';
+import {
+  getTopic,
+  getTopicContent,
+  hasTopic,
+  relatedTopics,
+  topicAlternates,
+  topicPath,
+  topicUrl
+} from '../data/topics';
+import { buildBreadcrumbSchema, buildFaqSchema, buildTopicWebPageSchema } from '../lib/schema';
+import { mapsUrl, plusCode } from '../data/site';
+
+interface Props {
+  locale: Locale;
+  slug: string;
+}
+
+const { locale, slug } = Astro.props;
+const topic = getTopic(slug);
+const t = getTopicContent(slug, locale);
+if (!topic || !t) throw new Error(`Missing topic content: ${slug}/${locale}`);
+
+const c = content[locale];
+const v = visitor[locale];
+const ui = topicUi[locale];
+const site = (Astro.site?.toString().replace(/\/$/, '')) || 'https://herculescave.com';
+const homeUrl = `${site}${basePath(locale)}`;
+const canonical = topicUrl(site, locale, slug);
+const alternates = topicAlternates(site, slug);
+const langLinks = Object.fromEntries(
+  alternates.filter((a) => a.hreflang !== 'x-default').map((a) => [a.hreflang, a.href])
+);
+const groupLabel = ui.groups[topic.group];
+const officialUrl = locale === 'fr'
+  ? 'https://e-services.minculture.gov.ma/fr/tickets/grottes-dhercule'
+  : 'https://e-services.minculture.gov.ma/en/tickets/grottes-dhercule';
+
+const schemas = [
+  buildTopicWebPageSchema({ site, canonical, locale, title: t.title, description: t.description }),
+  buildBreadcrumbSchema({
+    canonical,
+    items: [
+      { name: ui.home, item: homeUrl },
+      { name: groupLabel, item: `${homeUrl}#guides` },
+      { name: t.h1, item: canonical }
+    ]
+  }),
+  buildFaqSchema(t.faqs)
+];
+
+const sections = t.sections.map((s) => ({
+  heading: s.heading,
+  paragraphs: s.paragraphs ?? [],
+  bullets: s.bullets ?? []
+}));
+
+const quickLinks = [
+  { slug: 'tickets', label: ui.quickTickets, href: topicPath(locale, 'tickets') },
+  { slug: 'opening-hours', label: ui.quickHours, href: topicPath(locale, 'opening-hours') },
+  { slug: 'how-to-get-there', label: ui.quickDirections, href: topicPath(locale, 'how-to-get-there') },
+  { slug: 'map', label: ui.quickMap, href: `${homeUrl}#map` }
+].filter((link) => link.slug === 'map' || hasTopic(link.slug, locale));
+
+const related = relatedTopics(slug, locale).map((rt) => ({
+  slug: rt.slug,
+  title: getTopicContent(rt.slug, locale)?.h1 ?? rt.slug,
+  href: topicPath(locale, rt.slug)
+}));
+
+const showIllustration = ['photo-guide', 'photography-spots', 'africa-shaped-opening'].includes(slug);
+---
+
+<BaseLayout
+  locale={locale}
+  pageKind="topic"
+  title={t.title}
+  description={t.description}
+  canonicalPath={topicPath(locale, slug)}
+  alternates={alternates}
+  schemas={schemas}
+  langLinks={langLinks}
+>
+  <article class="section-shell topic-article pb-20 pt-40 md:pt-36">
+    <nav class="topic-breadcrumb" aria-label={ui.breadcrumbLabel}>
+      <a href={homeUrl}>{ui.home}</a>
+      <span aria-hidden="true">/</span>
+      <a href={`${homeUrl}#guides`}>{groupLabel}</a>
+      <span aria-hidden="true">/</span>
+      <span aria-current="page">{t.h1}</span>
+    </nav>
+
+    <p class="kicker mt-8 text-sm">{groupLabel} · {v.checked}</p>
+    <h1 class="mt-3 text-4xl font-black leading-tight md:text-5xl">{t.h1}</h1>
+    <p class="topic-lead mt-5 max-w-3xl text-lg leading-9 text-white/80">{t.lead}</p>
+
+    <section class="topic-quick mt-8" aria-label={ui.quickTitle}>
+      <h2 class="text-sm font-bold text-white/60">{ui.quickTitle}</h2>
+      <div class="quick-grid mt-3">
+        {quickLinks.map((link) => <a href={link.href} class="quick-link">{link.label}</a>)}
+      </div>
+    </section>
+
+    <div class="topic-sections mt-10 grid gap-5">
+      {sections.map((s) => (
+        <section class="card rounded-3xl p-6 md:p-8">
+          <h2 class="text-2xl font-black">{s.heading}</h2>
+          {s.paragraphs.map((p) => <p class="topic-copy mt-4">{p}</p>)}
+          {s.bullets.length > 0 && (
+            <ul class="topic-bullets mt-4">
+              {s.bullets.map((b) => <li>{b}</li>)}
+            </ul>
+          )}
+        </section>
+      ))}
+    </div>
+
+    {showIllustration && (
+      <section class="mt-10">
+        <h2 class="text-2xl font-black">{ui.photoHeading}</h2>
+        <p class="topic-copy mt-4 max-w-3xl">{ui.photoBody}</p>
+        <figure class="illustration-card mt-6">
+          <img src="/images/coastal-illustration.svg" width="1600" height="900" alt={v.illustration} loading="lazy" />
+          <figcaption>{v.illustration}</figcaption>
+        </figure>
+        <p class="mt-3 text-sm leading-7 text-white/50">{c.galleryNote}</p>
+      </section>
+    )}
+
+    <section id="faq" class="anchor-offset mt-14">
+      <h2 class="text-3xl font-black">{c.faqTitle}</h2>
+      <div class="mt-6 grid gap-4">
+        {t.faqs.map(([q, a]) => (
+          <details class="card rounded-3xl p-6">
+            <summary class="cursor-pointer list-none text-lg font-black">{q}</summary>
+            <p class="topic-copy mt-4">{a}</p>
+          </details>
+        ))}
+      </div>
+    </section>
+
+    {related.length > 0 && (
+      <section class="mt-14">
+        <h2 class="text-3xl font-black">{ui.relatedTitle}</h2>
+        <div class="related-grid mt-6">
+          {related.map((r) => (
+            <a class="card related-card rounded-3xl p-6" href={r.href}>
+              <span class="text-lg font-black">{r.title}</span>
+              <span class="mt-3 block text-sm text-[#8fd5d1]">{ui.readGuide} →</span>
+            </a>
+          ))}
+        </div>
+      </section>
+    )}
+
+    <aside class="card topic-sources mt-14 rounded-3xl p-6 md:p-8">
+      <h2 class="text-2xl font-black">{v.sources}</h2>
+      <p class="topic-copy mt-4">{ui.sourcesNote}</p>
+      <ul class="topic-source-links mt-4">
+        <li><a href={officialUrl} target="_blank" rel="noopener noreferrer">{v.official} ↗</a></li>
+        <li><a href="https://www.visitmorocco.com/en/travel/tangier" target="_blank" rel="noopener noreferrer">Moroccan National Tourist Office · Tangier ↗</a></li>
+        <li><a href={mapsUrl} target="_blank" rel="noopener noreferrer">Google Maps · {plusCode} ↗</a></li>
+      </ul>
+      <p class="mt-4 text-sm leading-7 text-white/55">{ui.notVerified}</p>
+      <p class="mt-3 text-sm leading-7 text-white/55">{c.footerDisclaimer}</p>
+      <a class="mt-5 inline-block underline" href={`${homeUrl}#guides`}>{ui.backToGuides}</a>
+    </aside>
+  </article>
+</BaseLayout>

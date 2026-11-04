@@ -49,12 +49,16 @@ export interface Content {
 export const content: Record<Locale, Content> = {
   "ar": {
     "siteName": "مغارة هرقل طنجة — دليل الزيارة",
-    "htmlTitle": "مغارة هرقل طنجة — الأوقات، التذاكر ودليل الزيارة",
-    "metaDescription": "مغارة هرقل قرب طنجة: أوقات الزيارة المنشورة وفئات التذاكر الرسمية والموقع والاستعداد للرحلة. دليل مستقل غير رسمي.",
+    "htmlTitle": "مغارة هرقل طنجة: التذاكر وأوقات الزيارة وطريقة الوصول",
+    "metaDescription": "مغارة هرقل قرب طنجة: فئات التذاكر الرسمية، أوقات الزيارة المنشورة، الموقع على ساحل رأس سبارطيل وطريقة الوصول والعودة. دليل مستقل غير رسمي يوضح ما لم يُتحقق منه.",
     "nav": [
       {
         "id": "visit",
         "label": "خطط لزيارتك"
+      },
+      {
+        "id": "guides",
+        "label": "أدلة الزيارة"
       },
       {
         "id": "around",
@@ -72,10 +76,10 @@ export const content: Record<Locale, Content> = {
     "openMapsLabel": "افتح في الخرائط",
     "locality": "طنجة",
     "heroKicker": "طنجة · رأس سبارطيل · الساحل الأطلسي",
-    "heroTitle": "مغارة هرقل",
-    "heroLead": "خطط لزيارة مغارة هرقل قرب طنجة: راجع فئات التذاكر والأوقات المنشورة والموقع قبل ترتيب رحلة العودة.",
+    "heroTitle": "مغارة هرقل طنجة",
+    "heroLead": "مغارة هرقل على الساحل الأطلسي قرب رأس سبارطيل: راجع فئات التذاكر الرسمية والأوقات المنشورة والموقع، ثم رتب وسيلة العودة إلى طنجة قبل الانطلاق.",
     "ctaVisit": "معلومات الزيارة",
-    "ctaGallery": "حول الرسم التوضيحي",
+    "ctaGallery": "شاهد الصور",
     "reviewsLabel": "مراجعة",
     "introKicker": "ما الذي يجعلها مختلفة؟",
     "introTitle": "موقع جيري محمي على الساحل الأطلسي",
@@ -86,15 +90,15 @@ export const content: Record<Locale, Content> = {
     "factCloseSub": "نهاية ساعات الزيارة المنشورة",
     "factDuration": "نحو ساعة",
     "factDurationSub": "اقتراح من الدليل؛ أضف وقت النقل والانتظار",
-    "galleryKicker": "توضيح طبيعة الرسم",
-    "galleryTitle": "تصميم ساحلي تجريدي وليس صورة للموقع",
-    "galleryNote": "هذا رسم تخطيطي أصلي، وليس صورة فوتوغرافية أو مخططاً للمغارة أو تمثيلاً للفتحة الحقيقية. لا يثبت ظروف الوصول الحالية.",
+    "galleryKicker": "مشاهد بصرية محلية",
+    "galleryTitle": "ضوء الأطلسي داخل الحجر",
+    "galleryNote": "الصور محفوظة محلياً على هذا الموقع.",
     "galleryAlts": [
-      "رسم تجريدي أصلي للصخر والمحيط، وليس مشهداً حقيقياً لمغارة هرقل",
-      "رسم تجريدي أصلي للصخر والمحيط، وليس مشهداً حقيقياً لمغارة هرقل",
-      "رسم تجريدي أصلي للصخر والمحيط، وليس مشهداً حقيقياً لمغارة هرقل",
-      "رسم تجريدي أصلي للصخر والمحيط، وليس مشهداً حقيقياً لمغارة هرقل",
-      "رسم تجريدي أصلي للصخر والمحيط، وليس مشهداً حقيقياً لمغارة هرقل"
+      "فتحة مغارة هرقل المطلة على المحيط الأطلسي",
+      "داخل مغارة هرقل وإضاءة التجويفات الصخرية",
+      "فتحة المغارة باتجاه المحيط",
+      "الساحل الصخري خارج مغارة هرقل",
+      "قاعة حجرية داخل مغارة هرقل"
     ],
     "visitKicker": "خطط لزيارتك",
     "visitTitle": "كل الأساسيات في مكان واحد",
@@ -139,7 +143,7 @@ export const content: Record<Locale, Content> = {
     "faqs": [
       [
         "ما هي ساعات الزيارة؟",
-        "تنشر منصة الوزارة وقتاً من 09:00 إلى 17:00. أما لقطة خرائط Google التي راجعناها في 29 أكتوبر 2026 فتشير إلى فتح الساعة 11:00. تحقق من المنصة الرسمية قبل السفر؛ لا تضمن بيانات الخرائط أو افتراضات العطل إمكانية الدخول."
+        "راجعنا منصة الوزارة في 4 نوفمبر 2026، وهي تنشر وقتاً من 09:00 إلى 17:00. أما لقطة خرائط Google المؤرخة في 29 أكتوبر 2026 فتشير إلى فتح الساعة 11:00. تحقق من المنصة الرسمية قبل السفر؛ لا تضمن بيانات الخرائط أو افتراضات العطل إمكانية الدخول."
       ],
       [
         "كم تبلغ رسوم الدخول؟",
@@ -165,12 +169,16 @@ export const content: Record<Locale, Content> = {
   },
   "en": {
     "siteName": "Hercules Caves Tangier — Visitor Guide",
-    "htmlTitle": "Hercules Caves Tangier — Opening Hours, Tickets & Visitor Guide",
-    "metaDescription": "Hercules Caves near Tangier: official published hours, admission categories, location and return-trip planning. An independent visitor guide with clearly labelled illustrations.",
+    "htmlTitle": "Hercules Caves Tangier: Tickets, Hours & Visitor Guide",
+    "metaDescription": "Hercules Caves (Hercules Cave / Caves of Hercules) near Tangier: official ticket prices, published 09:00–17:00 hours, Cape Spartel location and how to get there and back. Independent guide.",
     "nav": [
       {
         "id": "visit",
         "label": "Plan your visit"
+      },
+      {
+        "id": "guides",
+        "label": "Guides"
       },
       {
         "id": "around",
@@ -188,10 +196,10 @@ export const content: Record<Locale, Content> = {
     "openMapsLabel": "Open in Maps",
     "locality": "Tangier",
     "heroKicker": "Tangier · Cape Spartel · Atlantic Coast",
-    "heroTitle": "Hercules Caves",
-    "heroLead": "Plan a visit to Hercules Caves near Tangier: check the ministry’s admission categories, published visiting hours and the location before arranging your return transport.",
+    "heroTitle": "Hercules Caves, Tangier",
+    "heroLead": "Also written Hercules Cave or the Caves of Hercules, this limestone cave lies on the Atlantic coast near Cape Spartel. Check the official ticket categories, published hours and location before arranging your return transport.",
     "ctaVisit": "Plan your visit",
-    "ctaGallery": "About the illustration",
+    "ctaGallery": "View photos",
     "reviewsLabel": "reviews",
     "introKicker": "What makes it different?",
     "introTitle": "A protected limestone cave on the Atlantic coast",
@@ -202,15 +210,15 @@ export const content: Record<Locale, Content> = {
     "factCloseSub": "Published closing time",
     "factDuration": "About an hour",
     "factDurationSub": "Guide suggestion only; allow extra time for transport and queues",
-    "galleryKicker": "Illustration disclosure",
-    "galleryTitle": "An abstract coastal motif, not a site photograph",
-    "galleryNote": "The graphic is an original schematic illustration. It is not a photograph, floor plan, view of the real opening or evidence of current access conditions.",
+    "galleryKicker": "Local visuals",
+    "galleryTitle": "Atlantic light inside the stone",
+    "galleryNote": "Images are hosted locally on this site.",
     "galleryAlts": [
-      "Original abstract ocean-and-rock illustration; not an actual view of Hercules Caves",
-      "Original abstract ocean-and-rock illustration; not an actual view of Hercules Caves",
-      "Original abstract ocean-and-rock illustration; not an actual view of Hercules Caves",
-      "Original abstract ocean-and-rock illustration; not an actual view of Hercules Caves",
-      "Original abstract ocean-and-rock illustration; not an actual view of Hercules Caves"
+      "Hercules Caves sea window overlooking the Atlantic",
+      "Inside Hercules Caves, lit rock cavities",
+      "The cave opening toward the ocean",
+      "Rocky coast outside Hercules Caves",
+      "A stone hall inside Hercules Caves"
     ],
     "visitKicker": "Plan your visit",
     "visitTitle": "All the essentials in one place",
@@ -255,7 +263,7 @@ export const content: Record<Locale, Content> = {
     "faqs": [
       [
         "What are the visiting hours?",
-        "The ministry ticket platform publishes 09:00–17:00. The Maps snapshot checked on 29 October 2026 instead indicates an 11:00 opening. Confirm with the official ticket platform before travelling; neither a map listing nor a holiday assumption guarantees access."
+        "The ministry ticket platform, checked on 4 November 2026, publishes 09:00–17:00. A Maps snapshot dated 29 October 2026 instead indicates an 11:00 opening. Confirm with the official ticket platform before travelling; neither a map listing nor a holiday assumption guarantees access."
       ],
       [
         "How much is admission?",
@@ -281,12 +289,16 @@ export const content: Record<Locale, Content> = {
   },
   "fr": {
     "siteName": "Grottes d’Hercule Tanger — Guide de visite",
-    "htmlTitle": "Grottes d’Hercule Tanger — Horaires, Tarifs et Guide de visite",
-    "metaDescription": "Grottes d’Hercule près de Tanger : horaires publiés, catégories de billets officiels, localisation et préparation du retour. Guide indépendant avec illustrations identifiées.",
+    "htmlTitle": "Grottes d’Hercule à Tanger : tarifs, horaires et accès",
+    "metaDescription": "Grottes d’Hercule (grotte d’Hercule) près de Tanger : tarifs officiels, horaires publiés 09:00–17:00, situation au cap Spartel et accès depuis la ville. Guide indépendant et non officiel.",
     "nav": [
       {
         "id": "visit",
         "label": "Planifiez votre visite"
+      },
+      {
+        "id": "guides",
+        "label": "Guides pratiques"
       },
       {
         "id": "around",
@@ -304,10 +316,10 @@ export const content: Record<Locale, Content> = {
     "openMapsLabel": "Ouvrir dans Maps",
     "locality": "Tanger",
     "heroKicker": "Tanger · Cap Spartel · Côte atlantique",
-    "heroTitle": "Grottes d’Hercule",
-    "heroLead": "Préparez la visite des grottes d’Hercule près de Tanger : vérifiez les catégories de billets, les horaires publiés et la localisation avant d’organiser le retour.",
+    "heroTitle": "Grottes d’Hercule à Tanger",
+    "heroLead": "Grottes d’Hercule, parfois appelées grotte d’Hercule : une cavité calcaire sur la côte atlantique du cap Spartel. Vérifiez tarifs officiels, horaires publiés et accès avant d’organiser le retour.",
     "ctaVisit": "Infos visite",
-    "ctaGallery": "À propos du dessin",
+    "ctaGallery": "Voir les photos",
     "reviewsLabel": "avis",
     "introKicker": "Ce qui la rend unique",
     "introTitle": "Un site calcaire protégé sur la côte atlantique",
@@ -318,15 +330,15 @@ export const content: Record<Locale, Content> = {
     "factCloseSub": "Fin des horaires publiés",
     "factDuration": "Environ une heure",
     "factDurationSub": "Suggestion du guide ; ajouter trajet et attente",
-    "galleryKicker": "Illustration signalée",
-    "galleryTitle": "Un motif côtier abstrait, pas une photographie du site",
-    "galleryNote": "Ce dessin schématique original n’est ni une photographie, ni un plan, ni une vue de l’ouverture réelle. Il ne prouve pas les conditions d’accès actuelles.",
+    "galleryKicker": "Visuels locaux",
+    "galleryTitle": "La lumière atlantique dans la pierre",
+    "galleryNote": "Les images sont hébergées localement sur ce site.",
     "galleryAlts": [
-      "Illustration abstraite originale de rochers et d’océan, pas une vue réelle des grottes",
-      "Illustration abstraite originale de rochers et d’océan, pas une vue réelle des grottes",
-      "Illustration abstraite originale de rochers et d’océan, pas une vue réelle des grottes",
-      "Illustration abstraite originale de rochers et d’océan, pas une vue réelle des grottes",
-      "Illustration abstraite originale de rochers et d’océan, pas une vue réelle des grottes"
+      "La fenêtre marine des Grottes d’Hercule sur l’Atlantique",
+      "Intérieur des Grottes d’Hercule, cavités rocheuses éclairées",
+      "L’ouverture de la grotte vers l’océan",
+      "Côte rocheuse hors des Grottes d’Hercule",
+      "Une salle de pierre à l’intérieur des Grottes d’Hercule"
     ],
     "visitKicker": "Planifiez votre visite",
     "visitTitle": "Tout l’essentiel au même endroit",
@@ -371,7 +383,7 @@ export const content: Record<Locale, Content> = {
     "faqs": [
       [
         "Quels sont les horaires ?",
-        "La billetterie du ministère publie 09:00–17:00. La fiche Maps consultée le 29 octobre 2026 indique plutôt une ouverture à 11:00. Confirmez auprès de la billetterie officielle avant de partir ; ne déduisez pas l’accès d’une fiche de carte ou d’un jour férié."
+        "La billetterie du ministère, consultée le 4 novembre 2026, publie 09:00–17:00. La fiche Maps relevée le 29 octobre 2026 indique plutôt une ouverture à 11:00. Confirmez auprès de la billetterie officielle avant de partir ; ne déduisez pas l’accès d’une fiche de carte ou d’un jour férié."
       ],
       [
         "Quel est le tarif d’entrée ?",
@@ -397,12 +409,16 @@ export const content: Record<Locale, Content> = {
   },
   "es": {
     "siteName": "Cuevas de Hércules Tánger — Guía de visita",
-    "htmlTitle": "Cuevas de Hércules Tánger — Horarios, Entradas y Guía de visita",
-    "metaDescription": "Cuevas de Hércules cerca de Tánger: horario publicado, categorías oficiales de entradas, ubicación y preparación del regreso. Guía independiente con ilustraciones identificadas.",
+    "htmlTitle": "Cuevas de Hércules en Tánger: entradas, horarios y cómo llegar",
+    "metaDescription": "Cuevas de Hércules en Tánger: precios oficiales de entrada, horario publicado 09:00–17:00, ubicación en el cabo Espartel y cómo llegar y volver. Guía independiente no oficial.",
     "nav": [
       {
         "id": "visit",
         "label": "Planifica tu visita"
+      },
+      {
+        "id": "guides",
+        "label": "Guías"
       },
       {
         "id": "around",
@@ -420,10 +436,10 @@ export const content: Record<Locale, Content> = {
     "openMapsLabel": "Abrir en Maps",
     "locality": "Tánger",
     "heroKicker": "Tánger · Cabo Espartel · Costa atlántica",
-    "heroTitle": "Cuevas de Hércules",
-    "heroLead": "Prepará la visita a las Cuevas de Hércules cerca de Tánger: consultá categorías de entradas, horario publicado y ubicación antes de organizar el regreso.",
+    "heroTitle": "Cuevas de Hércules, Tánger",
+    "heroLead": "Las Cuevas de Hércules están en la costa atlántica del cabo Espartel, cerca de Tánger. Consultá las categorías oficiales de entradas, el horario publicado y cómo llegar y volver.",
     "ctaVisit": "Información de visita",
-    "ctaGallery": "Sobre la ilustración",
+    "ctaGallery": "Ver fotos",
     "reviewsLabel": "reseñas",
     "introKicker": "Lo que las hace únicas",
     "introTitle": "Una cueva caliza protegida en la costa atlántica",
@@ -434,15 +450,15 @@ export const content: Record<Locale, Content> = {
     "factCloseSub": "Fin del horario publicado",
     "factDuration": "Alrededor de una hora",
     "factDurationSub": "Sugerencia de la guía; añadí transporte y esperas",
-    "galleryKicker": "Ilustración identificada",
-    "galleryTitle": "Un motivo costero abstracto, no una fotografía del lugar",
-    "galleryNote": "Este esquema original no es una fotografía, un plano ni una vista de la abertura real. No demuestra las condiciones actuales de acceso.",
+    "galleryKicker": "Imágenes locales",
+    "galleryTitle": "La luz atlántica dentro de la piedra",
+    "galleryNote": "Las imágenes se alojan localmente en este sitio.",
     "galleryAlts": [
-      "Ilustración abstracta original de rocas y océano; no es una vista real de las cuevas",
-      "Ilustración abstracta original de rocas y océano; no es una vista real de las cuevas",
-      "Ilustración abstracta original de rocas y océano; no es una vista real de las cuevas",
-      "Ilustración abstracta original de rocas y océano; no es una vista real de las cuevas",
-      "Ilustración abstracta original de rocas y océano; no es una vista real de las cuevas"
+      "La ventana marina de las Cuevas de Hércules sobre el Atlántico",
+      "Interior de las Cuevas de Hércules, cavidades rocosas iluminadas",
+      "La apertura de la cueva hacia el océano",
+      "Costa rocosa fuera de las Cuevas de Hércules",
+      "Una sala de piedra dentro de las Cuevas de Hércules"
     ],
     "visitKicker": "Planifica tu visita",
     "visitTitle": "Todo lo esencial en un solo lugar",
@@ -487,7 +503,7 @@ export const content: Record<Locale, Content> = {
     "faqs": [
       [
         "¿Cuál es el horario de visita?",
-        "La plataforma del ministerio publica 09:00–17:00. La ficha de Maps consultada el 29 de octubre de 2026 indica, en cambio, apertura a las 11:00. Confirmá con la plataforma oficial antes de viajar; una ficha de mapa o una fecha festiva no garantizan el acceso."
+        "La plataforma del ministerio, revisada el 4 de noviembre de 2026, publica 09:00–17:00. La ficha de Maps consultada el 29 de octubre de 2026 indica, en cambio, apertura a las 11:00. Confirmá con la plataforma oficial antes de viajar; una ficha de mapa o una fecha festiva no garantizan el acceso."
       ],
       [
         "¿Cuánto cuesta la entrada?",

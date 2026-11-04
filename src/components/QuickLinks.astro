@@ -1,0 +1,28 @@
+---
+import type { Locale } from '../i18n';
+import { basePath } from '../i18n';
+import { hasTopic, topicPath } from '../data/topics';
+import { topicUi } from '../content/topic-ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const ui = topicUi[locale];
+const links = [
+  { slug: 'tickets', label: ui.quickTickets, href: topicPath(locale, 'tickets') },
+  { slug: 'opening-hours', label: ui.quickHours, href: topicPath(locale, 'opening-hours') },
+  { slug: 'how-to-get-there', label: ui.quickDirections, href: topicPath(locale, 'how-to-get-there') },
+  { slug: 'map', label: ui.quickMap, href: `${basePath(locale)}#map` }
+].filter((l) => l.slug === 'map' || hasTopic(l.slug, locale));
+---
+
+<section class="border-b border-white/10 bg-[#0c1f20] py-6" aria-label={ui.quickTitle}>
+  <div class="section-shell">
+    <p class="text-xs font-bold uppercase tracking-widest text-[#8fd5d1]">{ui.quickTitle}</p>
+    <div class="quick-grid mt-3">
+      {links.map((l) => <a class="quick-link" href={l.href}>{l.label}</a>)}
+    </div>
+  </div>
+</section>

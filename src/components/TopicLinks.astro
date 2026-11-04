@@ -1,0 +1,43 @@
+---
+import type { Locale } from '../i18n';
+import { GROUP_ORDER, getTopicContent, topicPath, topicsForLocale } from '../data/topics';
+import { topicUi } from '../content/topic-ui';
+
+interface Props {
+  locale: Locale;
+}
+
+const { locale } = Astro.props;
+const ui = topicUi[locale];
+const published = topicsForLocale(locale);
+const groups = GROUP_ORDER.map((id) => ({
+  id,
+  label: ui.groups[id],
+  intro: ui.groupIntros[id],
+  items: published
+    .filter((t) => t.group === id)
+    .map((t) => ({
+      title: getTopicContent(t.slug, locale)!.h1,
+      href: topicPath(locale, t.slug)
+    }))
+}));
+---
+
+<section id="guides" class="anchor-offset border-y border-white/10 bg-white/[.025] py-20">
+  <div class="section-shell">
+    <p class="kicker text-sm">{ui.guidesKicker}</p>
+    <h2 class="mt-2 text-3xl font-black md:text-4xl">{ui.guidesTitle}</h2>
+    <p class="mt-4 max-w-3xl leading-8 text-white/70">{ui.guidesIntro}</p>
+    <div class="mt-10 grid gap-5 md:grid-cols-2">
+      {groups.map((g) => (
+        <section class="card rounded-3xl p-6 md:p-7">
+          <h3 class="text-xl font-black">{g.label}</h3>
+          <p class="mt-2 text-sm leading-7 text-white/55">{g.intro}</p>
+          <ul class="topic-cluster-list mt-5">
+            {g.items.map((item) => <li><a href={item.href}>{item.title}</a></li>)}
+          </ul>
+        </section>
+      ))}
+    </div>
+  </div>
+</section>

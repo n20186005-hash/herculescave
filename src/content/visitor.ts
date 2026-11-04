@@ -2,7 +2,7 @@ export const visitor = {
   "en": {
     "official": "Ministry ticket platform",
     "sourceHeading": "Official admission and published hours",
-    "checked": "Sources checked: 29 October 2026",
+    "checked": "Official platform checked: 4 November 2026 · Maps hours snapshot: 29 October 2026",
     "hours": "The platform publishes 09:00–17:00. Maps indicates 11:00 opening in the dated snapshot; confirm before travelling.",
     "ticketHeading": "Admission only · DH (Moroccan dirham)",
     "categories": [
@@ -13,7 +13,7 @@ export const visitor = {
     ],
     "free": "The English page mentions free entry for reduced mobility, and for Moroccan nationals on Fridays and the first day of national or religious holidays. The French notice mentions only the Moroccan-national provision. Confirm eligibility and conditions with the official platform; we do not infer a rule for children under seven.",
     "ads": "Commercial tour and transfer advertisements are separate from these admission categories. This guide does not sell tickets.",
-    "maps": "Google Maps snapshot · 29 October 2026",
+    "maps": "Google Maps rating snapshot · 4 November 2026",
     "illustration": "Original abstract illustration · not a documentary photo or a site plan",
     "legalTitle": "Privacy and use of this guide",
     "privacy": "This independent, non-profit tourism and cultural guide loads Google Analytics for usage statistics and a Google Maps frame. Google receives connection data and may use cookies or identifiers. There are no accounts, forms or bookings. No prior-consent control is promised.",
@@ -30,7 +30,7 @@ export const visitor = {
   "fr": {
     "official": "Billetterie du ministère",
     "sourceHeading": "Entrée officielle et horaires publiés",
-    "checked": "Sources consultées : 29 octobre 2026",
+    "checked": "Plateforme officielle consultée le 4 novembre 2026 · relevé Maps (horaires) du 29 octobre 2026",
     "hours": "La plateforme publie 09:00–17:00. La fiche Maps indique une ouverture à 11:00 dans le relevé daté ; confirmez avant le départ.",
     "ticketHeading": "Entrée seule · DH (dirham marocain)",
     "categories": [
@@ -41,7 +41,7 @@ export const visitor = {
     ],
     "free": "La page anglaise mentionne la gratuité pour mobilité réduite et pour les Marocains les vendredis et premiers jours des fêtes nationales ou religieuses. La notice française ne mentionne que la disposition pour les Marocains. Confirmez conditions et justificatifs sur la plateforme ; aucune règle n’est déduite pour les moins de sept ans.",
     "ads": "Les publicités de circuits et transferts sont distinctes de ces catégories d’entrée. Ce guide ne vend pas de billets.",
-    "maps": "Relevé Google Maps · 29 octobre 2026",
+    "maps": "Relevé de note Google Maps · 4 novembre 2026",
     "illustration": "Illustration abstraite originale · ni photo documentaire ni plan",
     "legalTitle": "Confidentialité et utilisation du guide",
     "privacy": "Ce guide touristique et culturel indépendant et sans but lucratif charge Google Analytics et un cadre Google Maps. Google reçoit des données de connexion et peut employer cookies ou identifiants. Pas de comptes, formulaires ou réservations. Aucun contrôle de consentement préalable n’est promis.",
@@ -58,7 +58,7 @@ export const visitor = {
   "es": {
     "official": "Plataforma de entradas del ministerio",
     "sourceHeading": "Entrada oficial y horario publicado",
-    "checked": "Fuentes consultadas: 29 de octubre de 2026",
+    "checked": "Plataforma oficial revisada el 4 de noviembre de 2026 · consulta de Maps (horarios) del 29 de octubre de 2026",
     "hours": "La plataforma publica 09:00–17:00. Maps indica apertura a las 11:00 en la consulta fechada; confirmá antes de viajar.",
     "ticketHeading": "Sólo entrada · DH (dirham marroquí)",
     "categories": [
@@ -69,7 +69,7 @@ export const visitor = {
     ],
     "free": "La página inglesa menciona gratuidad por movilidad reducida y para marroquíes los viernes y el primer día de fiestas nacionales o religiosas. El aviso francés sólo menciona la disposición para marroquíes. Confirmá requisitos y condiciones en la plataforma; no deducimos reglas para menores de siete años.",
     "ads": "Los anuncios de tours y traslados son distintos de estas categorías de entrada. Esta guía no vende boletos.",
-    "maps": "Consulta de Google Maps · 29 de octubre de 2026",
+    "maps": "Consulta de la valoración en Google Maps · 4 de noviembre de 2026",
     "illustration": "Ilustración abstracta original · no es una foto documental ni un plano",
     "legalTitle": "Privacidad y uso de la guía",
     "privacy": "Esta guía turística y cultural independiente y sin fines de lucro carga Google Analytics para estadísticas y un marco de Google Maps. Google recibe datos de conexión y puede usar cookies o identificadores. No hay cuentas, formularios ni reservas. No se promete un control de consentimiento previo.",
@@ -86,7 +86,7 @@ export const visitor = {
   "ar": {
     "official": "منصة تذاكر الوزارة",
     "sourceHeading": "رسوم الدخول الرسمية والأوقات المنشورة",
-    "checked": "مراجعة المصادر: 29 أكتوبر 2026",
+    "checked": "مراجعة المنصة الرسمية: 4 نوفمبر 2026 · لقطة أوقات الخرائط: 29 أكتوبر 2026",
     "hours": "تنشر المنصة وقتاً من 09:00 إلى 17:00. تشير لقطة الخرائط المؤرخة إلى فتح الساعة 11:00؛ تحقق قبل السفر.",
     "ticketHeading": "الدخول فقط · درهم مغربي",
     "categories": [
@@ -97,7 +97,7 @@ export const visitor = {
     ],
     "free": "تذكر الصفحة الإنجليزية دخولاً مجانياً لذوي الحركة المحدودة وللمغاربة أيام الجمعة وأول أيام الأعياد الوطنية والدينية. أما الإشعار الفرنسي فيذكر بند المغاربة فقط. تحقق من الأهلية والشروط لدى المنصة، ولا نستنتج قاعدة لمن هم دون السابعة.",
     "ads": "إعلانات الجولات والنقل منفصلة عن فئات تذكرة الدخول هذه. لا يبيع الدليل تذاكر.",
-    "maps": "لقطة خرائط Google · 29 أكتوبر 2026",
+    "maps": "لقطة تقييم خرائط Google · 4 نوفمبر 2026",
     "illustration": "رسم تجريدي أصلي، وليس صورة توثيقية أو مخططاً للموقع",
     "legalTitle": "الخصوصية واستخدام الدليل",
     "privacy": "دليل سياحي وثقافي مستقل غير ربحي يحمّل Google Analytics للإحصاءات وإطار خرائط Google. تتلقى Google بيانات اتصال وقد تستخدم ملفات ارتباط أو معرّفات. لا توجد حسابات أو نماذج أو حجوزات، ولا نَعِد بأداة موافقة مسبقة.",
