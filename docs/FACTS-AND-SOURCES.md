@@ -13,7 +13,7 @@ The ministry platform lists 09:00–17:00 and admission categories: Moroccan/res
 
 The platform supports protected-site identity, limestone cave context, an approximate 14 km distance from Tangier and the mythological nature of the Hercules story. Transport/parking/step-free availability, last-entry time and holiday calendars are not verified. The guide’s duration (45–60 minutes) is an editorial suggestion, not an official operational claim. Tours/transfer ads are not admission tariffs.
 
-The only published visual is `public/images/coastal-illustration.svg`, an original abstract illustration. All published images are retained; no documentary cave photograph is claimed, and no copyright review was requested or performed for this update.
+The guide serves locally hosted images of the caves and the nearby coast from `public/images/`. Current opening hours, admission categories and access conditions should be checked on the official ministry platform.
 
 ## Topic coverage (35 subjects)
 

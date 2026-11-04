@@ -39,7 +39,7 @@ const pageDescription = isTopic ? (description ?? c.metaDescription) : (pageKind
 const siteUrl = (Astro.site?.toString().replace(/\/$/, '')) || 'https://herculescave.com';
 const path = basePath(locale);
 const canonical = pageKind === "error" ? undefined : (isTopic && canonicalPath ? `${siteUrl}${canonicalPath}` : `${siteUrl}${Astro.url.pathname}`);
-const heroImage = `${siteUrl}/images/coastal-illustration.svg`;
+const heroImage = `${siteUrl}/images/hercules-ocean-window.jpg`;
 
 const alternates = pageKind === "error" ? [] : (isTopic ? (alternatesProp ?? []) : buildAlternates(siteUrl).map(a => ({...a, href: pageKind === "information" ? a.href + "information/" : a.href})));
 
@@ -63,7 +63,7 @@ const websiteLd = buildWebSiteSchema({ site: siteUrl, locale, name: siteNames[lo
     <meta property="og:title" content={pageTitle} />
     <meta property="og:description" content={pageDescription} />
     <meta property="og:image" content={heroImage} />
-    <meta property="og:image:alt" content={v.illustration} />
+    <meta property="og:image:alt" content={c.galleryAlts[0]} />
     <meta property="og:url" content={canonical} />
     <meta property="og:locale" content={ogLocale[locale]} />
     <meta property="og:site_name" content={siteNames[locale]} />
@@ -71,7 +71,7 @@ const websiteLd = buildWebSiteSchema({ site: siteUrl, locale, name: siteNames[lo
     <meta name="twitter:title" content={pageTitle} />
     <meta name="twitter:description" content={pageDescription} />
     <meta name="twitter:image" content={heroImage} />
-    <meta name="twitter:image:alt" content={v.illustration} />
+    <meta name="twitter:image:alt" content={c.galleryAlts[0]} />
     <link rel="icon" type="image/svg+xml" href="/icons/favicon.svg" />
     <link rel="icon" type="image/png" sizes="32x32" href="/icons/favicon-32.png" />
     <link rel="icon" type="image/png" sizes="16x16" href="/icons/favicon-16.png" />

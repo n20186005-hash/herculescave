@@ -57,7 +57,7 @@ export const frTopics: Record<string, TopicContent> = {
     lead: 'Que la visite en vaille la peine dépend de ce que vous attendez d’une demi-journée près de Tanger. Cette page expose ce que les sources officielles décrivent réellement, pour décider sans superlatifs inventés.',
     sections: [
       { heading: 'Ce que la description officielle étaye', paragraphs: ['La plateforme ministérielle décrit des cavernes calcaires sombres et humides avec une ouverture vers l’océan, dans le massif du cap Spartel à environ 14 km de Tanger. L’Office national marocain du tourisme présente la grotte et la côte environnante comme partie de l’attrait naturel et culturel de Tanger. Ce sont les affirmations solides dont nous disposons.'] },
-      { heading: 'Ce que nous ne pouvons promettre', paragraphs: ['Nous n’avons pas vérifié l’éclairage, un accès sans marches, l’accès intérieur exact, les salles d’attente ou la capacité de stationnement. Nous ne publions pas non plus de photographies documentaires des grottes : la seule image de ce guide est une illustration abstraite originale, clairement identifiée. Si vous avez besoin d’un site pleinement accessible ou d’un itinéraire photo vérifié, vérifiez ces points directement auprès de l’exploitant.'] },
+      { heading: 'Ce que nous ne pouvons promettre', paragraphs: ['Nous n’avons pas vérifié l’éclairage, un accès sans marches, l’accès intérieur exact, les salles d’attente ou la capacité de stationnement. Si vous avez besoin d’un site pleinement accessible, vérifiez ces points directement auprès de l’exploitant.'] },
       { heading: 'Quand la sortie a le plus de sens', paragraphs: ['Les grottes s’insèrent au mieux comme une étape d’une sortie côtière au cap Spartel, combinée aux horaires publiés et à un retour planifié vers Tanger. Si vous n’avez qu’une heure en ville, ou si la plateforme officielle indique le site fermé à votre date, un plan centré sur la ville vous servira mieux.'] }
     ],
     faqs: [
@@ -79,7 +79,7 @@ export const frTopics: Record<string, TopicContent> = {
     faqs: [
       ['Que dois-je vérifier en premier ?', 'Confirmez les horaires d’ouverture en vigueur et votre catégorie de billet sur la plateforme ministérielle officielle, puis organisez un transport incluant le retour vers Tanger.'],
       ['Dois-je réserver une visite guidée ?', 'Cela dépend de votre plan. Le prix d’un circuit commercial peut inclure transport et autres services et n’est pas le tarif d’entrée. Visites indépendantes et forfaits sont des achats séparés ; comparez ce qui est réellement inclus.'],
-      ['Y a-t-il de vraies photos des grottes sur ce guide ?', 'Non. Nous publions une seule illustration abstraite originale, clairement identifiée comme telle, et non comme photographie documentaire ou plan du site.']
+      ['Où voir des images des grottes ?', 'La galerie de ce guide présente les grottes et le littoral voisin. Vérifiez les modalités de visite sur la plateforme officielle avant le départ.']
     ]
   },
   'entrance-facilities': {
@@ -106,13 +106,13 @@ export const frTopics: Record<string, TopicContent> = {
     sections: [
       { heading: 'Tarifs et horaires', paragraphs: ['La billetterie ministérielle publie quatre catégories en dirhams et une plage de 09:00–17:00, vérifiée le 4 novembre 2026. Un relevé Google Maps daté indique une ouverture à 11:00 ; en cas de divergence, la plateforme officielle prime. Nous ne publions ni heure limite d’entrée ni calendrier de fêtes non consulté.'] },
       { heading: 'Accès', paragraphs: ['La plateforme situe les grottes dans le massif du cap Spartel à environ 14 km de Tanger. Un opérateur de bus touristique publie un itinéraire desservant cette zone, mais saison et horaires sont à confirmer pour votre date. Nous ne publions ni tarifs, ni numéros de lignes, ni durées de trajet fixes.'] },
-      { heading: 'Accessibilité et images', paragraphs: ['Marches, éclairage, toilettes, stationnement et accès en fauteuil ne sont pas vérifiés par ce guide. Son unique visuel est une illustration abstraite originale, ni photographie documentaire, ni plan, ni vue de l’ouverture réelle. Le récit d’Hercule est présenté comme un mythe, non comme une histoire de la formation de la grotte.'] }
+      { heading: 'Accessibilité et images', paragraphs: ['Marches, éclairage, toilettes, stationnement et accès en fauteuil ne sont pas vérifiés par ce guide. Le récit d’Hercule est présenté comme un mythe, non comme une histoire de la formation de la grotte.'] }
     ],
     faqs: [
       ['Quel est le tarif d’entrée ?', '30 DH pour un adulte marocain ou résident, 10 DH pour un enfant marocain ou résident de 7 à 13 ans, 80 DH pour un adulte étranger et 40 DH pour un enfant étranger de 7 à 13 ans, selon la plateforme officielle vérifiée le 4 novembre 2026.'],
       ['Quels sont les horaires ?', 'La plateforme officielle publie 09:00–17:00. Un relevé Google Maps du 29 octobre 2026 indiquait 11:00. Vérifiez pour votre date ; les dispositions pour les fêtes et le Ramadan ne sont pas clairement publiées.'],
       ['S’agit-il d’un site officiel ?', 'Non. Ce guide touristique indépendant et sans but lucratif ne représente pas la gestion du site, ne vend pas de billets et n’est affilié à aucune autorité.'],
-      ['Peut-on voir des photos des grottes ici ?', 'Ce guide ne publie pas de photographie documentaire. Son unique image est une illustration abstraite originale, clairement identifiée.']
+      ['Peut-on voir des photos des grottes ici ?', 'Oui. La galerie présente les grottes et la côte atlantique. Vérifiez les modalités de visite sur la plateforme officielle avant le départ.']
     ]
   },
   'how-to-get-there': {
@@ -266,28 +266,28 @@ export const frTopics: Record<string, TopicContent> = {
     lead: 'Les grottes sont largement associées à une ouverture vers l’Atlantique dont le contour est souvent comparé à la forme de l’Afrique. Cette page décrit la particularité sans revendiquer une image documentaire que nous n’avons pas.',
     sections: [
       { heading: 'Ce que disent les sources officielles', paragraphs: ['La plateforme ministérielle décrit des cavernes calcaires sombres et humides, avec une ouverture vers l’océan. Les écrits touristiques sur le site qualifient couramment le contour de cette ouverture de ressemblant à l’Afrique. Nous le rapportons comme description souvent répétée, non comme mesure ni silhouette vérifiée.'] },
-      { heading: 'Ce que nous ne pouvons montrer ni garantir', paragraphs: ['Ce guide ne publie pas de photographies documentaires des grottes. Sa seule illustration originale est abstraite et n’est explicitement pas une vue de l’ouverture réelle. Nous ne garantissons pas non plus que chaque zone ou point de vue intérieur est accessible lors d’une visite ; demandez au personnel quelles sections sont ouvertes.'] },
+      { heading: 'Ce que nous ne pouvons garantir', paragraphs: ['Nous ne garantissons pas non plus que chaque zone ou point de vue intérieur est accessible lors d’une visite ; demandez au personnel quelles sections sont ouvertes.'] },
       { heading: 'La voir lors de votre visite', paragraphs: ['Demandez à l’arrivée quelle partie de la grotte donne vers l’océan et si ce point de vue est inclus dans l’itinéraire de visite actuel. L’éclairage intérieur, les surfaces humides et la circulation des visiteurs peuvent affecter ce que vous pouvez voir et photographier ; gardez des attentes flexibles.'] }
     ],
     faqs: [
-      ['L’ouverture de la grotte ressemble-t-elle vraiment à l’Afrique ?', 'C’est une description courante dans les écrits touristiques. Nous n’avons pas vérifié le contour à partir d’une photographie documentaire de ce site et ne présentons pas l’illustration comme preuve.'],
+      ['L’ouverture de la grotte ressemble-t-elle vraiment à l’Afrique ?', 'C’est une description courante dans les écrits touristiques. Nous n’avons pas vérifié le contour nous-mêmes.'],
       ['Puis-je photographier l’ouverture ?', 'Beaucoup de visiteurs le font, mais nous n’avons pas vérifié les règles photo, l’usage d’un trépied ni l’accès à chaque point de vue. Demandez au personnel sur place et suivez ses instructions.'],
       ['L’ouverture est-elle visible depuis l’extérieur des grottes ?', 'Nous ne publions pas de point de vue extérieur vérifié. Les sources officielles décrivent une ouverture vers l’océan ; vérifiez l’itinéraire actuel auprès de l’exploitant.']
     ]
   },
   'photo-guide': {
     title: 'Photos des Grottes d’Hercule | Ce que publie ce guide',
-    description: 'Un état honnête des images des Grottes d’Hercule : l’illustration abstraite originale de ce site, pourquoi ce n’est pas une photo, et comment lire les résultats d’images.',
+    description: 'Guide pratique des photos des Grottes d’Hercule : les images de ce site et comment lire les résultats d’images.',
     h1: 'Photos des Grottes d’Hercule et images de ce guide',
     lead: 'Si vous arrivez d’une recherche d’images « صور مغارة هرقل » ou « Grottes d’Hercule photos », cette page explique exactement ce que publie ce guide indépendant — et ce qu’il ne publie pas.',
     sections: [
-      { heading: 'Aucune photo documentaire ici', paragraphs: ['Ce guide ne publie pas de photographies des grottes. Son seul visuel est une composition abstraite originale de mer et de formes rocheuses, identifiée dans toutes les langues comme une illustration. Ce n’est ni une photographie, ni un plan, ni une représentation de l’ouverture réelle, ni une preuve des conditions d’accès actuelles. Nous ne le renommons pas pour correspondre à une requête d’images.'] },
+      { heading: 'Images des grottes et du littoral', paragraphs: ['La galerie présente l’intérieur des grottes, l’ouverture sur l’océan et la côte atlantique voisine. Les images aident à se représenter le site, mais ne confirment ni l’accès, ni les horaires, ni les équipements en vigueur : vérifiez-les sur la plateforme officielle.'] },
       { heading: 'Lire les résultats d’images', paragraphs: ['Les images des moteurs proviennent de sites variés et peuvent être anciennes, retouchées, prises lors de circuits privés ou légendées de façon inexacte. Comparez la légende aux informations officielles avant d’organiser une visite autour d’une photo. Une légende affirmant un point de vue ou un équipement précis ne constitue pas une vérification.'], bullets: ['Vérifiez s’il s’agit d’une photo, d’un dessin ou d’un rendu', 'Préférez les légendes qui nomment le lieu et la date', 'Ne déduisez pas d’une photo l’absence de marches, l’éclairage ou le stationnement', 'Utilisez les sources officielles pour les conditions d’ouverture'] },
       { heading: 'Où trouver des descriptions fiables', paragraphs: ['La billetterie ministérielle décrit les cavernes calcaires et l’ouverture vers l’océan ; l’Office national marocain du tourisme présente le site dans le cadre du littoral de Tanger. Pour l’état visuel actuel, votre propre visite ou une photographie datée et attribuée sont plus fiables qu’une image anonyme.'] }
     ],
     faqs: [
-      ['Ce site propose-t-il de vraies photos des grottes ?', 'Non. Il présente une seule illustration abstraite originale, clairement identifiée dans les quatre langues, et ne la présente pas comme une photographie documentaire.'],
-      ['Puis-je réutiliser l’illustration ?', 'Ce guide ne se prononce pas sur une licence de réutilisation. Contactez-nous avant toute republication d’un élément du site.'],
+      ['Ce site propose-t-il des photos des grottes d’Hercule ?', 'Oui. La galerie présente les grottes et le littoral voisin. Vérifiez les modalités de visite sur la plateforme officielle avant le départ.'],
+      ['D’où viennent les images de la galerie ?', 'Elles sont hébergées localement avec ce guide. Vérifiez les modalités de visite sur la plateforme officielle avant le départ.'],
       ['Pourquoi les résultats d’images montrent-ils une ouverture en forme d’Afrique ?', 'L’ouverture vers l’océan est souvent décrite ainsi. Nous ne disposons pas d’image documentaire propre pour vérifier ce contour ; voir la page dédiée à ce que disent les sources officielles.']
     ]
   },
@@ -295,7 +295,7 @@ export const frTopics: Record<string, TopicContent> = {
     title: 'Meilleurs spots photo aux Grottes d’Hercule | Lumière et angles',
     description: 'Planification photo pratique pour les Grottes d’Hercule : lumière intérieure versus extérieure, ouverture vers l’océan, foule et timing — sans affirmations non vérifiées sur les points de vue ni le trépied.',
     h1: 'Photographier aux Grottes d’Hercule',
-    lead: 'Cette page aide à planifier quoi photographier lors d’une visite. Elle n’affirme pas de points de vue nommés non vérifiés, et n’utilise pas l’illustration abstraite du site comme s’il s’agissait d’une vraie photo.',
+    lead: 'Cette page aide à planifier quoi photographier lors d’une visite. Elle n’affirme pas de points de vue nommés non vérifiés.',
     sections: [
       { heading: 'Travaillez avec la lumière disponible', paragraphs: ['La description officielle mentionne des cavernes sombres et humides avec une ouverture vers l’océan. Ce fort contraste entre ombre intérieure et lumière atlantique est le principal défi photographique. Laissez vos yeux s’habituer, protégez le matériel de l’humidité, et vérifiez si le flash ou un trépied sont autorisés avant de les utiliser — nous n’avons pas vérifié ces règles.'] },
       { heading: 'Timing et foule', paragraphs: ['La plage de visite publiée est 09:00–17:00. Les créneaux plus matinaux dans cette plage peuvent être plus calmes, mais nous ne promettons pas de niveau de fréquentation. La météo côtière change vite au cap Spartel ; un ciel couvert peut adoucir le contraste à l’ouverture tandis que la pluie peut affecter les chemins extérieurs. Confirmez l’ouverture du site par mauvais temps avant de partir.'] },
@@ -555,7 +555,7 @@ export const frTopics: Record<string, TopicContent> = {
     sections: [
       { heading: 'La forme de la route', paragraphs: ['Démarrez aux grottes sur le massif du cap Spartel, puis suivez l’Atlantique vers la zone d’Achakkar et les points de vue du cap avant de revenir à Tanger. L’Office national marocain du tourisme présente cette côte comme l’un des paysages naturels de Tanger. Nous ne publions pas de description route par route, distances ni temps de trajet.'], bullets: ['Grottes d’abord, dans la plage publiée 09:00–17:00', 'Points de vue côtiers comme arrêts optionnels, gérés séparément', 'Retour à Tanger convenu avant le départ'] },
       { heading: 'Vérifiez avant de vous y fier', paragraphs: ['Nous n’avons pas vérifié l’accès routier actuel, les zones de stationnement, les conditions d’ouverture des points de vue, les fermetures saisonnières ni les chemins piétons. La météo et le vent côtiers peuvent modifier les conditions vite. Confirmez localement, et ne présumez pas qu’un billet de grotte couvre un autre arrêt le long de la route.'] },
-      { heading: 'Pour les photographes', paragraphs: ['La vive lumière atlantique et le contraste avec l’intérieur de la grotte caractérisent la plupart des photos de cette côte. Gardez des légendes précises sur l’endroit où chaque prise a été faite, et n’utilisez pas l’illustration abstraite de ce guide comme représentation d’un point de vue réel.'] }
+      { heading: 'Pour les photographes', paragraphs: ['La vive lumière atlantique et le contraste avec l’intérieur de la grotte caractérisent la plupart des photos de cette côte. Gardez des légendes précises sur l’endroit où chaque prise a été faite.'] }
     ],
     faqs: [
       ['La route côtière convient-elle à un voyage en voiture ?', 'Elle peut se planifier, mais nous ne vérifions pas les conditions routières actuelles, la signalisation ni le stationnement. Vérifiez une carte en direct et les conseils locaux sur place.'],

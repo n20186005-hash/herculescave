@@ -58,29 +58,29 @@ export const esTopics: Record<string, TopicContent> = {
     sections: [
       { heading: 'Precios y horarios', paragraphs: ['La plataforma del ministerio publica cuatro categorías de admisión en dírhams y una franja de 09:00–17:00, revisada el 4 de noviembre de 2026. Una consulta fechada a Google Maps indica apertura a las 11:00; ante la diferencia, prima la plataforma oficial. No publicamos una hora límite de entrada ni un calendario de festivos que no hayamos consultado.'] },
       { heading: 'Cómo llegar', paragraphs: ['La plataforma sitúa las cuevas en el macizo del cabo Espartel a unos 14 km de Tánger. Un operador de bus turístico publica un recorrido por la zona, pero temporada y horarios deben confirmarse para tu fecha. No publicamos tarifas, números de líneas ni tiempos de viaje fijos.'] },
-      { heading: 'Accesibilidad e imágenes', paragraphs: ['Escalones, iluminación, baños, estacionamiento y acceso en silla de ruedas no están verificados por esta guía. Su único gráfico es una ilustración abstracta original: ni foto documental, ni plano, ni vista de la abertura real. La historia de Hércules se presenta como mito, no como explicación histórica de la formación de la cueva.'] }
+      { heading: 'Accesibilidad e imágenes', paragraphs: ['Escalones, iluminación, baños, estacionamiento y acceso en silla de ruedas no están verificados por esta guía. La historia de Hércules se presenta como mito, no como explicación histórica de la formación de la cueva.'] }
     ],
     faqs: [
       ['¿Cuánto cuesta la entrada?', '30 DH para adulto marroquí o residente, 10 DH para niño marroquí o residente de 7 a 13 años, 80 DH para adulto extranjero y 40 DH para niño extranjero de 7 a 13 años, según la plataforma oficial revisada el 4 de noviembre de 2026.'],
       ['¿Cuál es el horario?', 'La plataforma oficial publica 09:00–17:00. Una consulta a Google Maps del 29 de octubre de 2026 indicaba 11:00. Verificá para tu fecha; las disposiciones para festivos y Ramadán no están claramente publicadas.'],
       ['¿Es este un sitio oficial?', 'No. Esta es una guía turística independiente y sin fines de lucro. No representa a la administración de las cuevas, no vende entradas y no está afiliada a organismos públicos.'],
-      ['¿Puedo ver fotos de las cuevas aquí?', 'Esta guía no publica fotografías documentales. Su única imagen es una ilustración abstracta original, identificada claramente como tal.']
+      ['¿Puedo ver fotos de las cuevas aquí?', 'Sí. La galería muestra las cuevas y la costa atlántica. Confirmá las condiciones de visita en la plataforma oficial antes de viajar.']
     ]
   },
   'photo-guide': {
     title: 'Fotos de las Cuevas de Hércules | Qué publica esta guía',
-    description: 'Una explicación honesta sobre las imágenes de las Cuevas de Hércules: la ilustración abstracta original de este sitio, por qué no es una foto y cómo leer los resultados de imágenes.',
+    description: 'Guía práctica de las fotos de las Cuevas de Hércules: las imágenes de este sitio y cómo leer los resultados de imágenes.',
     h1: 'Fotos de las Cuevas de Hércules e imágenes de esta guía',
     lead: 'Si llegaste desde una búsqueda de imágenes como «صور مغارة هرقل» o «Fotos de las Cuevas de Hércules», esta página explica exactamente qué publica esta guía independiente y qué no.',
     sections: [
-      { heading: 'Aquí no hay fotos documentales', paragraphs: ['Esta guía no publica fotografías de las cuevas. Su único gráfico es una composición abstracta original de mar y formas rocosas, identificada en todos los idiomas como ilustración. No es una fotografía, ni un plano, ni una representación de la abertura real, ni una prueba de las condiciones actuales de acceso. No la renombramos para que encaje con una búsqueda de imágenes.'] },
+      { heading: 'Imágenes de las cuevas y la costa', paragraphs: ['La galería muestra el interior de las cuevas, la abertura al océano y la costa atlántica cercana. Las imágenes ayudan a imaginar el lugar, pero no confirman el acceso, los horarios ni los servicios vigentes: verificá esos datos en la plataforma oficial.'] },
       { heading: 'Cómo leer los resultados de imágenes', paragraphs: ['Las imágenes de los buscadores provienen de muchos sitios y pueden ser antiguas, retocadas, tomadas en tours privados o estar mal descritas. Compará la descripción con la información oficial antes de organizar una visita alrededor de una foto. Un pie que afirma un mirador o un servicio concreto no es una verificación.'], bullets: ['Comprobá si es foto, dibujo o render', 'Preferí pies que nombren el lugar y la fecha', 'No deduzcas de una foto la ausencia de escalones, la iluminación o el estacionamiento', 'Usá fuentes oficiales para las condiciones de apertura'] },
       { heading: 'Dónde están las descripciones fiables', paragraphs: ['La plataforma del ministerio describe las cavernas calcáreas y la abertura hacia el océano; la Oficina Nacional Marroquí de Turismo presenta el lugar dentro de la costa de Tánger. Para el estado visual actual, tu propia visita o una fotografía fechada y atribuida son más fiables que una imagen sin fuente.'] }
     ],
     faqs: [
-      ['¿Este sitio tiene fotos reales de las cuevas?', 'No. Tiene una sola ilustración abstracta original, identificada claramente en los cuatro idiomas, y no la presentamos como fotografía documental.'],
-      ['¿Puedo reutilizar la ilustración?', 'Esta guía no afirma ninguna licencia de reutilización. Contactanos antes de republicar cualquier recurso del sitio.'],
-      ['¿Por qué aparece una abertura con forma de África en las imágenes?', 'La abertura hacia el océano suele describirse así. No tenemos una imagen documental propia para verificar el contorno; consultá la página dedicada a lo que dicen las fuentes oficiales.']
+      ['¿Este sitio tiene fotos de las Cuevas de Hércules?', 'Sí. La galería muestra las cuevas y la costa cercana. Confirmá las condiciones de visita en la plataforma oficial antes de viajar.'],
+      ['¿De dónde vienen las imágenes de la galería?', 'Se sirven localmente con esta guía. Confirmá las condiciones de visita en la plataforma oficial antes de viajar.'],
+      ['¿Por qué aparece una abertura con forma de África en las imágenes?', 'La abertura hacia el océano suele describirse así. No verificamos el contorno por nuestra cuenta; consultá la página dedicada a lo que dicen las fuentes oficiales.']
     ]
   },
   'cap-spartel-route': {
@@ -122,7 +122,7 @@ export const esTopics: Record<string, TopicContent> = {
     lead: 'Que la visita valga la pena depende de lo que esperás de una media jornada cerca de Tánger. Esta página expone lo que las fuentes oficiales describen realmente, para que decidas sin superlativos inventados.',
     sections: [
       { heading: 'Lo que respalda la descripción oficial', paragraphs: ['La plataforma del ministerio describe cavernas calcáreas oscuras y húmedas con una abertura hacia el océano, en el macizo del cabo Espartel a unos 14 km de Tánger. La Oficina Nacional Marroquí de Turismo presenta la cueva y la costa circundante como parte del atractivo natural y cultural de Tánger. Esas son las afirmaciones firmes de las que disponemos.'] },
-      { heading: 'Lo que no podemos prometer', paragraphs: ['No verificamos la iluminación, un acceso sin escalones, el acceso interior exacto, las zonas de espera ni la capacidad de estacionamiento. Tampoco publicamos fotografías documentales de las cuevas: el único gráfico de esta guía es una ilustración abstracta original, claramente identificada. Si necesitás un atractivo totalmente accesible o un itinerario verificado para fotos, verificá esos puntos directamente con el operador.'] },
+      { heading: 'Lo que no podemos prometer', paragraphs: ['No verificamos la iluminación, un acceso sin escalones, el acceso interior exacto, las zonas de espera ni la capacidad de estacionamiento. Si necesitás un atractivo totalmente accesible, verificá esos puntos directamente con el operador.'] },
       { heading: 'Cuándo el viaje tiene más sentido', paragraphs: ['Las cuevas funcionan mejor como una parada en una salida costera del cabo Espartel, combinadas con el horario publicado y una vuelta planeada a Tánger. Si solo tenés una hora en la ciudad, o si la plataforma oficial muestra el sitio cerrado para tu fecha, un plan centrado en la ciudad te convendrá más.'] }
     ],
     faqs: [
@@ -144,7 +144,7 @@ export const esTopics: Record<string, TopicContent> = {
     faqs: [
       ['¿Qué debo verificar primero?', 'Confirmá el horario de apertura actual y tu categoría de ticket en la plataforma oficial del ministerio, y luego organizá el transporte que incluya la vuelta a Tánger.'],
       ['¿Debo reservar un tour?', 'Depende de tu plan. El precio de un tour comercial puede incluir transporte y otros servicios y no es la tarifa de admisión. Las visitas independientes y los paquetes son compras separadas; compará qué incluyen realmente.'],
-      ['¿Hay fotos reales de las cuevas en esta guía?', 'No. Publicamos una ilustración abstracta original y la etiquetamos claramente como ilustración, no como fotografía documental ni como plano del sitio.']
+      ['¿Dónde ver imágenes de las cuevas?', 'La galería de esta guía muestra las cuevas y la costa cercana. Confirmá las condiciones de visita en la plataforma oficial antes de viajar.']
     ]
   },
   'entrance-facilities': {
@@ -293,16 +293,16 @@ export const esTopics: Record<string, TopicContent> = {
   },
   'africa-shaped-opening': {
     title: 'La abertura con forma de África en las Cuevas de Hércules',
-    description: 'La famosa abertura hacia el mar en las Cuevas de Hércules suele describirse como similar al mapa de África. Lo que dicen las fuentes oficiales, y lo que esta guía no puede confirmar con sus propias fotos.',
+    description: 'La famosa abertura hacia el mar en las Cuevas de Hércules suele describirse como similar al mapa de África. Lo que dicen las fuentes oficiales y lo que sigue sin verificar.',
     h1: 'La abertura hacia el mar de las Cuevas de Hércules',
-    lead: 'Las cuevas se asocian ampliamente con una abertura hacia el Atlántico cuya silueta suele compararse con la forma de África. Esta página describe la característica sin reclamar una imagen documental que no tenemos.',
+    lead: 'Las cuevas se asocian ampliamente con una abertura hacia el Atlántico cuya silueta suele compararse con la forma de África. Esta página describe la característica y señala lo que sigue sin verificar.',
     sections: [
       { heading: 'Lo que describen las fuentes oficiales', paragraphs: ['La plataforma de tickets del ministerio describe cavernas calcáreas oscuras y húmedas, con una abertura hacia el océano. La escritura turística sobre el sitio suele referirse a la silueta de esa abertura como semejante a África. Lo reportamos como una descripción ampliamente repetida, no como una medición ni como una silueta verificada.'] },
-      { heading: 'Lo que no podemos mostrar ni garantizar', paragraphs: ['Esta guía no publica fotografías documentales de las cuevas. Su única ilustración original es abstracta y se identifica explícitamente como no vista de la abertura real. Tampoco garantizamos que toda área interior o mirador sea accesible durante una visita; consultá con el personal qué secciones están abiertas.'] },
+      { heading: 'Lo que no podemos garantizar', paragraphs: ['Tampoco garantizamos que toda área interior o mirador sea accesible durante una visita; consultá con el personal qué secciones están abiertas.'] },
       { heading: 'Verla en tu visita', paragraphs: ['Preguntá al llegar qué parte de la cueva mira hacia el océano y si ese mirador está incluido en la ruta de visita actual. La iluminación interior, las superficies húmedas y el flujo de visitantes pueden afectar lo que podés ver y fotografiar, así que mantené expectativas flexibles.'] }
     ],
     faqs: [
-      ['¿La abertura de la cueva se parece realmente a África?', 'Esa es una descripción común en la escritura turística. No verificamos la silueta con una fotografía documental en este sitio y no presentamos la ilustración como prueba.'],
+      ['¿La abertura de la cueva se parece realmente a África?', 'Esa es una descripción común en la escritura turística. No verificamos la silueta por nuestra cuenta.'],
       ['¿Puedo fotografiar la abertura?', 'Muchos visitantes lo hacen, pero no verificamos normas de fotografía, uso de trípode ni acceso a cada mirador. Preguntá al personal en el sitio y seguí sus instrucciones.'],
       ['¿La abertura es visible desde fuera de las cuevas?', 'No publicamos un mirador exterior verificado. Las fuentes oficiales describen una abertura hacia el océano; consultá la ruta actual con el operador.']
     ]
@@ -311,7 +311,7 @@ export const esTopics: Record<string, TopicContent> = {
     title: 'Mejores lugares para fotografiar las Cuevas de Hércules | Luz y ángulos',
     description: 'Planificación práctica de fotografía para las Cuevas de Hércules: luz interior frente a exterior, la abertura hacia el océano, multitudes y horarios — sin afirmaciones no verificadas de miradores ni trípode.',
     h1: 'Fotografía en las Cuevas de Hércules',
-    lead: 'Esta página te ayuda a planear qué fotografiar en una visita. No reclama miradores con nombre que no verificamos, y no usa la ilustración abstracta del sitio como si fuera una foto real.',
+    lead: 'Esta página te ayuda a planear qué fotografiar en una visita. No reclama miradores con nombre que no verificamos.',
     sections: [
       { heading: 'Trabajá con la luz que tenés', paragraphs: ['La descripción oficial menciona cavernas oscuras y húmedas con una abertura al océano. Ese fuerte contraste entre la sombra interior y la luz diurna del Atlántico es el principal desafío fotográfico. Dejá que tus ojos se adapten, mantené el equipo seco, y consultá si se permiten flash o trípodes antes de usarlos —no verificamos esas normas.'] },
       { heading: 'Horarios y multitudes', paragraphs: ['La franja de visita publicada es 09:00–17:00. Las franjas más tempranas dentro de esa ventana pueden estar más tranquilas, pero no prometemos niveles de afluencia. El clima costero cambia rápido en el cabo Espartel; las condiciones nubladas pueden suavizar el contraste en la abertura mientras la lluvia puede afectar los caminos al aire libre. Confirmá que el sitio esté abierto con mal tiempo antes de viajar.'] },
@@ -555,7 +555,7 @@ export const esTopics: Record<string, TopicContent> = {
     sections: [
       { heading: 'La forma de la ruta', paragraphs: ['Empezá en las cuevas en el macizo del cabo Espartel, luego seguí la costa atlántica hacia la zona de Achakkar y los miradores del cabo antes de volver a Tánger. La Oficina Nacional Marroquí de Turismo presenta esta costa como uno de los paisajes naturales de Tánger. No publicamos una descripción carretera por carretera, distancias ni tiempos de conducción.'], bullets: ['Cuevas primero, dentro de la franja publicada 09:00–17:00', 'Miradores costeros como paradas opcionales, gestionadas por separado', 'Vuelta a Tánger acordada antes de salir'] },
       { heading: 'Verificá antes de confiar en ella', paragraphs: ['No verificamos el acceso por carretera actual, áreas de estacionamiento, condiciones de apertura de miradores, cierres por temporada ni caminos peatonales. El clima y el viento costero pueden cambiar las condiciones rápido. Confirmalo localmente, y no asumas que un ticket de cuevas cubre cualquier otra parada a lo largo de la ruta.'] },
-      { heading: 'Para fotógrafos', paragraphs: ['La fuerte luz atlántica y el contraste con el interior de la cueva definen la mayoría de las fotos en esta costa. Mantené los pies de foto precisos sobre dónde se tomó cada toma, y no uses la ilustración abstracta de esta guía como representación de un mirador real.'] }
+      { heading: 'Para fotógrafos', paragraphs: ['La fuerte luz atlántica y el contraste con el interior de la cueva definen la mayoría de las fotos en esta costa. Mantené los pies de foto precisos sobre dónde se tomó cada toma.'] }
     ],
     faqs: [
       ['¿Es la ruta costera adecuada para conducir por cuenta propia?', 'Se puede planificar, pero no verificamos las condiciones de camino actuales, señalización ni estacionamiento. Consultá un mapa en vivo y el consejo local el día de la visita.'],

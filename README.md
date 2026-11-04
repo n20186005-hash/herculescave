@@ -14,7 +14,7 @@ The confirmed existing Worker is `herculescave`; the adapter explicitly reads `w
 
 The page links the ministry ticket platform with its four admission categories, published hours and eligibility qualifications. Maps hours are a dated third-party snapshot and differ from the platform; neither becomes an unconditional schedule in structured data. Maps ratings are attributed and dated, without AggregateRating or a LocalBusiness claim. Duration is a guide suggestion; unverified parking, restaurant or step-free claims are removed or qualified.
 
-All five synthetic photo fallbacks were removed. The original vector motif is clearly labelled in all locales as a non-documentary illustration; it is not a photo or site plan. See IMAGE-SOURCES.md. The guide discloses actual GA/Maps loading and independent Cloudflare hosting/possible analytics in translated information pages. It does not promise a consent control or legal compliance.
+The guide uses locally hosted images of the caves and the Atlantic coast. See IMAGE-SOURCES.md. The guide discloses actual GA/Maps loading and independent Cloudflare hosting/possible analytics in translated information pages. It does not promise a consent control or legal compliance.
 
 ## Topic guides
 

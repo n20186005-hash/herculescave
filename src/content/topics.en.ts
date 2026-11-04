@@ -57,7 +57,7 @@ export const enTopics: Record<string, TopicContent> = {
     lead: 'Whether the caves are worth the trip depends on what you want from a half day near Tangier. This page sets out what official sources actually describe, so you can decide without relying on invented superlatives.',
     sections: [
       { heading: 'What the official description supports', paragraphs: ['The ministry ticket platform describes dark, humid limestone caverns with an opening towards the ocean, on the Cap Spartel massif about 14 km from Tangier. The Moroccan National Tourist Office presents the cave and the surrounding coast as part of Tangier’s natural and cultural appeal. Those are the firm claims available to us.'] },
-      { heading: 'What we cannot promise', paragraphs: ['We have not verified lighting, a step-free route, exact interior access, waiting areas or parking capacity. We also do not publish documentary photographs of the caves: the only graphic on this guide is an original abstract illustration, clearly labelled as such. If you need a fully accessible attraction or a photo-verified itinerary, verify those points directly with the operator first.'] },
+      { heading: 'What we cannot promise', paragraphs: ['We have not verified lighting, a step-free route, exact interior access, waiting areas or parking capacity. If you need a fully accessible attraction, verify those points directly with the operator first.'] },
       { heading: 'When the trip makes most sense', paragraphs: ['The caves work best as one stop in a Cap Spartel coast outing, combined with published opening hours and a planned return to Tangier. If you only have an hour in the city, or if the official platform shows the site closed for your date, a city-focused plan may serve you better.'] }
     ],
     faqs: [
@@ -79,7 +79,7 @@ export const enTopics: Record<string, TopicContent> = {
     faqs: [
       ['What should I check first?', 'Confirm the current opening hours and your ticket category on the official ministry platform, then arrange transport that includes the return to Tangier.'],
       ['Should I book a tour?', 'That depends on your plans. A commercial tour price can include transport and other services and is not the admission tariff. Independent visits and packages are separate purchases; compare what is actually included.'],
-      ['Are there real photos of the caves on this guide?', 'No. We publish one original abstract illustration and label it clearly as an illustration, not a documentary photograph or a site plan.']
+      ['Where can I see images of the caves?', 'The gallery on this guide shows the caves and the nearby coast. Check the official platform for current visit arrangements before travelling.']
     ]
   },
   'entrance-facilities': {
@@ -106,13 +106,13 @@ export const enTopics: Record<string, TopicContent> = {
     sections: [
       { heading: 'Money and timing', paragraphs: ['The ministry platform lists four admission categories in dirhams and a 09:00–17:00 visiting window, checked 4 November 2026. A dated Google Maps snapshot shows an 11:00 opening; where sources disagree, use the official platform. We do not publish a last-entry time or a holiday calendar that we have not seen.'] },
       { heading: 'Getting there', paragraphs: ['The official platform places the caves on the Cap Spartel massif about 14 km from Tangier. A sightseeing bus operator publishes a route serving the Cap Spartel area, but seasonal operation and timetables must be checked for your date. We do not publish fares, local bus numbers or fixed journey times.'] },
-      { heading: 'Access and images', paragraphs: ['Steps, lighting, toilets, parking and wheelchair access are not verified by this guide. The single graphic on this site is an original abstract illustration, not a documentary photograph, plan or view of the real opening. The Hercules story is presented as mythology, not as a historical account of the cave’s formation.'] }
+      { heading: 'Access and images', paragraphs: ['Steps, lighting, toilets, parking and wheelchair access are not verified by this guide. The Hercules story is presented as mythology, not as a historical account of the cave’s formation.'] }
     ],
     faqs: [
       ['How much is admission?', '30 DH Moroccan/resident adult, 10 DH Moroccan/resident child 7–13, 80 DH foreign adult, 40 DH foreign child 7–13, per the official platform checked 4 November 2026. Confirm before paying.'],
       ['What are the opening hours?', 'The official platform publishes 09:00–17:00. A Google Maps snapshot from 29 October 2026 showed 11:00. Check the official page for your date; holiday and Ramadan arrangements are not clearly published.'],
       ['Is this an official website?', 'No. This is an independent, non-profit visitor guide. It is not cave management, does not sell tickets and is not affiliated with government bodies.'],
-      ['Can I see photos of the caves here?', 'This guide has no documentary photographs. Its one image is an original abstract illustration, clearly labelled. Use official sources or your own visit for actual views.']
+      ['Can I see photos of the caves here?', 'Yes. The gallery shows the caves and the Atlantic coast. Check the official platform for current visit arrangements before travelling.']
     ]
   },
   'how-to-get-there': {
@@ -261,41 +261,41 @@ export const enTopics: Record<string, TopicContent> = {
   },
   'africa-shaped-opening': {
     title: 'The Africa-Shaped Cave Opening at Hercules Caves',
-    description: 'The famous sea-facing opening at Hercules Caves is often described as resembling the map of Africa. What official sources say, and what this guide cannot confirm with its own photos.',
+    description: 'The famous sea-facing opening at Hercules Caves is often described as resembling the map of Africa. What official sources say, and what remains unverified.',
     h1: 'The sea-facing opening of Hercules Caves',
-    lead: 'The caves are widely associated with an opening towards the Atlantic whose outline is often compared with the shape of Africa. This page describes the feature without claiming a documentary image we do not have.',
+    lead: 'The caves are widely associated with an opening towards the Atlantic whose outline is often compared with the shape of Africa. This page describes the feature and marks what remains unverified.',
     sections: [
       { heading: 'What official sources describe', paragraphs: ['The ministry ticket platform describes limestone caverns that are dark and humid, with an opening towards the ocean. Tourism writing about the site commonly refers to the outline of that opening as resembling Africa. We report that as a widely repeated description, not as a measurement or a verified silhouette.'] },
-      { heading: 'What we cannot show or guarantee', paragraphs: ['This guide publishes no documentary photographs of the caves. Its single original illustration is abstract and is explicitly not a view of the real opening. We also do not guarantee that every interior area or viewpoint is accessible during a visit; check with staff which sections are open.'] },
+      { heading: 'What we cannot guarantee', paragraphs: ['We also do not guarantee that every interior area or viewpoint is accessible during a visit; check with staff which sections are open.'] },
       { heading: 'Seeing it on your visit', paragraphs: ['Ask on arrival which part of the cave looks towards the ocean and whether that viewpoint is included in the current visiting route. Interior lighting, wet surfaces and visitor flow can affect what you can see and photograph, so keep expectations flexible.'] }
     ],
     faqs: [
-      ['Does the cave opening really look like Africa?', 'That is a common description in tourism writing. We have not verified the outline from a documentary photograph on this site and do not present the illustration as proof.'],
+      ['Does the cave opening really look like Africa?', 'That is a common description in tourism writing. We have not verified the outline ourselves.'],
       ['Can I photograph the opening?', 'Many visitors do, but we have not verified photography rules, tripod use or access to every viewpoint. Ask staff on site and follow their instructions.'],
       ['Is the opening visible from outside the caves?', 'We do not publish a verified exterior viewpoint. Official sources describe an opening towards the ocean; check the current route with the operator.']
     ]
   },
   'photo-guide': {
     title: 'Hercules Caves Photos | What This Guide Actually Publishes',
-    description: 'An honest guide to Hercules Caves images: the original abstract illustration on this site, why it is not a documentary photo, and how to read image search results responsibly.',
+    description: 'A practical guide to Hercules Caves photos: the images on this site and how to read image search results responsibly.',
     h1: 'Hercules Caves photos and the images on this guide',
-    lead: 'If you arrived from an image search for صور مغارة هرقل or “Hercules Caves photos”, this page explains exactly what this independent guide publishes — and what it does not.',
+    lead: 'If you arrived from an image search for صور مغارة هرقل or “Hercules Caves photos”, this page explains what the images show and how to check them against official information.',
     sections: [
-      { heading: 'No documentary photos here', paragraphs: ['This guide does not publish photographs of the caves. Its only scenic graphic is an original abstract composition of sea and stone-like shapes, labelled in every language as an illustration. It is not a photograph, a floor plan, a depiction of the real opening, or evidence of current access conditions. We do not relabel it to match a photo search query.'] },
+      { heading: 'Images of the caves and coast', paragraphs: ['The gallery shows the cave interior, the ocean-facing opening and the surrounding Atlantic coast. Images help you picture the site, but they do not confirm current access, opening hours or facilities; check those on the official platform.'] },
       { heading: 'How to use photo search results', paragraphs: ['Images in search results come from many sites and may be old, retouched, taken from private tours or captioned inaccurately. Compare the description with the official site information before planning around a picture. A caption claiming a specific viewpoint or facility is not verification of it.'], bullets: ['Check whether an image is a photo, an illustration or a rendering', 'Prefer captions that name the location and date', 'Do not infer step-free access, lighting or parking from a photo', 'Use official sources for current opening conditions'] },
       { heading: 'Where the trustworthy descriptions are', paragraphs: ['The ministry platform describes the limestone caverns and the ocean-facing opening; the Moroccan National Tourist Office presents the site within the Tangier coast. For current visual conditions, your own visit or a dated, attributed photograph is more reliable than an unlabelled image. Our photography page covers practical on-site considerations.'] }
     ],
     faqs: [
-      ['Does this site have real photos of Hercules Caves?', 'No. It has one original abstract illustration, clearly labelled as such in all four languages. We do not present it as a documentary photograph.'],
-      ['Can I reuse the illustration?', 'This guide makes no claim about licensing for reuse. Please contact us before republishing any site asset.'],
-      ['Why do image results show an Africa-shaped opening?', 'The sea-facing opening is often described in those terms. We have no documentary image of our own to verify the outline; see the dedicated page for what official sources say.']
+      ['Does this site have photos of Hercules Caves?', 'Yes. The gallery shows the caves and the nearby coast. Check the official platform for current visit arrangements before travelling.'],
+      ['Where do the gallery images come from?', 'They are hosted locally with this guide. Check the official platform for current visit arrangements before travelling.'],
+      ['Why do image results show an Africa-shaped opening?', 'The sea-facing opening is often described in those terms. We have not verified the outline ourselves; see the dedicated page for what official sources say.']
     ]
   },
   'photography-spots': {
     title: 'Best Photography Spots at Hercules Caves | Light and Angles',
     description: 'Practical photography planning for Hercules Caves: interior versus exterior light, the ocean-facing opening, crowds and timing — without unverified viewpoint or tripod claims.',
     h1: 'Photography at Hercules Caves',
-    lead: 'This page helps you plan what to photograph on a visit. It does not claim named viewpoints we have not verified, and it does not use the site’s abstract illustration as if it were a real photo.',
+    lead: 'This page helps you plan what to photograph on a visit. It does not claim named viewpoints we have not verified.',
     sections: [
       { heading: 'Work with the light you get', paragraphs: ['The official description mentions dark, humid caverns with an opening to the ocean. That strong contrast between interior shadow and Atlantic daylight is the main photographic challenge. Give your eyes time to adjust, keep equipment dry, and check whether flash or tripods are permitted before using them — we have not verified those rules.'] },
       { heading: 'Timing and crowds', paragraphs: ['The published visiting window is 09:00–17:00. Earlier slots within that window may be quieter, but we do not promise crowd levels. Coastal weather changes quickly at Cap Spartel; overcast conditions can soften the contrast at the opening while rain can affect outdoor paths. Confirm the site is open in poor weather before travelling.'] },
@@ -555,7 +555,7 @@ export const enTopics: Record<string, TopicContent> = {
     sections: [
       { heading: 'The shape of the route', paragraphs: ['Begin at the caves on the Cap Spartel massif, then follow the Atlantic coast towards the Achakkar area and the cape viewpoints before returning to Tangier. The Moroccan National Tourist Office presents this coast as one of Tangier’s natural landscapes. We do not publish a road-by-road description, distances or driving times.'], bullets: ['Caves first, inside the published 09:00–17:00 window', 'Coastal viewpoints as optional, separately managed stops', 'Return to Tangier agreed before departure'] },
       { heading: 'Verify before relying on it', paragraphs: ['We have not verified current road access, parking areas, viewpoint opening conditions, seasonal closures or pedestrian paths. Coastal weather and wind can change conditions quickly. Confirm locally, and do not assume a cave ticket covers any other stop along the route.'] },
-      { heading: 'For photographers', paragraphs: ['Strong Atlantic light and the contrast with the cave interior shape most photos on this coast. Keep captions accurate about where each shot was taken, and do not use this guide’s abstract illustration as a depiction of a real viewpoint.'] }
+      { heading: 'For photographers', paragraphs: ['Strong Atlantic light and the contrast with the cave interior shape most photos on this coast. Keep captions accurate about where each shot was taken.'] }
     ],
     faqs: [
       ['Is the coastal route suitable for self-drive?', 'It can be planned, but we do not verify current road conditions, signage or parking. Check a live map and local advice on the day.'],

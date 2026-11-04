@@ -21,8 +21,6 @@ export interface TopicUi {
   backToGuides: string;
   breadcrumbLabel: string;
   sourcesNote: string;
-  photoHeading: string;
-  photoBody: string;
   notVerified: string;
 }
 
@@ -59,8 +57,6 @@ export const topicUi: Record<Locale, TopicUi> = {
     backToGuides: 'العودة إلى كل الأدلة',
     breadcrumbLabel: 'مسار الصفحة',
     sourcesNote: 'هذا دليل مستقل غير رسمي ولا يبيع تذاكر. نستند إلى منصة تذاكر وزارة الشباب والثقافة والتواصل، والمكتب الوطني المغربي للسياحة، ونقطة خرائط Google، مع تدوين تاريخ المراجعة. أي ترتيب محلي غير مؤكد يشار إليه صراحةً.',
-    photoHeading: 'صور هذا الدليل',
-    photoBody: 'لا يملك هذا الدليل صوراً فوتوغرافية توثيقية للمغارة. الرسم الوحيد المنشور هنا عمل تجريدي أصلي، وليس صورة للموقع ولا مخططاً ولا دليلاً على شكل الفتحة الحقيقية. لا نصف صورة غير موجودة بأنها مشهد حقيقي.',
     notVerified: 'لم نتحقق من هذا الترتيب محلياً؛ استفسر من إدارة الموقع أو من مقدم الخدمة قبل الاعتماد عليه.'
   },
   en: {
@@ -95,8 +91,6 @@ export const topicUi: Record<Locale, TopicUi> = {
     backToGuides: 'Back to all guides',
     breadcrumbLabel: 'Breadcrumb',
     sourcesNote: 'This is an independent, unofficial guide and does not sell tickets. We rely on the Ministry of Youth, Culture and Communication ticket platform, the Moroccan National Tourist Office and the Google Maps point, with the check date shown. Any arrangement we could not verify locally is labelled as such.',
-    photoHeading: 'About the images on this guide',
-    photoBody: 'This guide does not publish documentary photographs of the caves. The only graphic is an original abstract illustration: it is not a site photograph, a plan or evidence of the real opening. We do not label an illustration as a real view.',
     notVerified: 'We have not verified this arrangement locally; ask the site operator or your service provider before relying on it.'
   },
   fr: {
@@ -131,8 +125,6 @@ export const topicUi: Record<Locale, TopicUi> = {
     backToGuides: 'Retour à tous les guides',
     breadcrumbLabel: 'Fil d’Ariane',
     sourcesNote: 'Ce guide indépendant et non officiel ne vend pas de billets. Il s’appuie sur la billetterie du ministère de la Jeunesse, de la Culture et de la Communication, l’Office national marocain du tourisme et le point Google Maps, avec la date de vérification indiquée. Tout point non vérifié localement est signalé.',
-    photoHeading: 'À propos des images du guide',
-    photoBody: 'Ce guide ne publie pas de photographie documentaire des grottes. Le seul visuel est une illustration abstraite originale : ni photo du site, ni plan, ni preuve de l’ouverture réelle. Une illustration n’est jamais présentée comme une vue réelle.',
     notVerified: 'Ce point n’a pas été vérifié localement ; renseignez-vous auprès du gestionnaire du site ou de votre prestataire.'
   },
   es: {
@@ -167,8 +159,6 @@ export const topicUi: Record<Locale, TopicUi> = {
     backToGuides: 'Volver a todas las guías',
     breadcrumbLabel: 'Ruta de navegación',
     sourcesNote: 'Esta guía es independiente, no oficial y no vende entradas. Se apoya en la plataforma de entradas del Ministerio de Juventud, Cultura y Comunicación, la Oficina Nacional Marroquí de Turismo y el punto de Google Maps, con la fecha de consulta indicada. Todo aspecto no verificado en el lugar se señala.',
-    photoHeading: 'Sobre las imágenes de esta guía',
-    photoBody: 'Esta guía no publica fotografías documentales de las cuevas. El único gráfico es una ilustración abstracta original: no es una foto del lugar, ni un plano, ni una prueba de la abertura real. Nunca presentamos una ilustración como vista real.',
     notVerified: 'No hemos verificado este punto en el lugar; consultá al responsable del sitio o a tu prestador antes de darlo por hecho.'
   }
 };

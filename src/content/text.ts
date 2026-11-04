@@ -16,6 +16,11 @@ export interface Content {
   introKicker: string;
   introTitle: string;
   introBody: string;
+  managementKicker: string;
+  managementTitle: string;
+  managementBody1: string;
+  managementBody2: string;
+  managementNote: string;
   factOpen: string;
   factOpenSub: string;
   factClose: string;
@@ -84,6 +89,11 @@ export const content: Record<Locale, Content> = {
     "introKicker": "ما الذي يجعلها مختلفة؟",
     "introTitle": "موقع جيري محمي على الساحل الأطلسي",
     "introBody": "تضع منصة تذاكر الوزارة مغارة هرقل ضمن كتلة رأس سبارطيل على بعد نحو 14 كيلومتراً من طنجة. وتصف تجاويف جيرية مظلمة ورطبة ذات فتحة نحو المحيط. أما ارتباط المكان بهرقل فهو من الأساطير اليونانية وليس تفسيراً مثبتاً لتكوّن المغارة.",
+    "managementKicker": "عن الموقع وإدارته",
+    "managementTitle": "من يدير مغارة هرقل؟",
+    "managementBody1": "تُنشر رسوم الدخول وفئات التذاكر وأوقات الزيارة عبر منصة التذاكر الرسمية لوزارة الشباب والثقافة والتواصل، بينما تتولى الجهة المشغلة في الموقع ترتيبات الاستقبال والدخول.",
+    "managementBody2": "تقع المغارة ضمن كتلة رأس سبارطيل على الساحل الأطلسي، على بعد نحو 14 كيلومتراً من طنجة. وتصف المصادر الرسمية تجاويف جيرية مظلمة ورطبة لها فتحة نحو المحيط، ويرتبط اسمها بأسطورة هرقل؛ وهي اليوم من محطات الزيارة المعروفة في محيط طنجة.",
+    "managementNote": "قد تتغير الأوقات وفئات الدخول؛ تحقق منها في المنصة الرسمية قبل السفر.",
     "factOpen": "09:00",
     "factOpenSub": "بداية ساعات الزيارة المنشورة",
     "factClose": "17:00",
@@ -150,8 +160,8 @@ export const content: Record<Locale, Content> = {
         "الفئات الرسمية: بالغ مغربي أو مقيم 30 درهماً؛ طفل مغربي أو مقيم من 7 إلى 13 سنة 10 دراهم؛ بالغ أجنبي 80 درهماً؛ طفل أجنبي من 7 إلى 13 سنة 40 درهماً. قد تشمل إعلانات الجولات النقل والخدمات وليست تعرفة الدخول. تحقق من فئتك والمبلغ في المنصة الرسمية."
       ],
       [
-        "هل يمثل الرسم المغارة الحقيقية؟",
-        "لا. إنه تصميم تجريدي أصلي وليس صورة توثيقية أو مخططاً. راجع المصادر الرسمية لمعرفة الموقع الحقيقي؛ لا يثبت الرسم الشكل الدقيق للفتحة أو المسارات أو المرافق."
+        "هل هذا الموقع الرسمي للمغارة؟",
+        "لا. هذا دليل مستقل غير رسمي؛ تُنشر التذاكر والأوقات عبر منصة الوزارة، وتتولى الجهة المشغلة ترتيبات الدخول في الموقع. تحقق من المنصة الرسمية قبل السفر."
       ],
       [
         "هل المسار بلا درجات والموقف مضمون؟",
@@ -204,6 +214,11 @@ export const content: Record<Locale, Content> = {
     "introKicker": "What makes it different?",
     "introTitle": "A protected limestone cave on the Atlantic coast",
     "introBody": "The Ministry’s ticket platform places the protected Hercules Caves on the Cape Spartel massif, about 14 km from Tangier. It describes dark, humid limestone caverns with an opening to the ocean. The association with Hercules belongs to Greek mythology, rather than a verified account of the cave’s formation.",
+    "managementKicker": "About the site and its management",
+    "managementTitle": "Who manages Hercules Caves?",
+    "managementBody1": "Admission categories, prices and opening hours are published on the official ticket platform of Morocco’s Ministry of Youth, Culture and Communication, while on-site reception and entry arrangements are handled by the site operator.",
+    "managementBody2": "The caves lie on the Atlantic coast of the Cap Spartel massif, about 14 km from Tangier. Official sources describe dark, humid limestone caverns with an opening towards the ocean, and the site is widely associated with the Hercules legend. Today it is one of the best-known stops on the Tangier coast.",
+    "managementNote": "Hours and admission categories can change; confirm them on the official platform before travelling.",
     "factOpen": "09:00",
     "factOpenSub": "Published opening time",
     "factClose": "17:00",
@@ -270,8 +285,8 @@ export const content: Record<Locale, Content> = {
         "The official categories are Moroccan/resident adult 30 DH; Moroccan/resident child aged 7–13, 10 DH; foreign adult 80 DH; foreign child aged 7–13, 40 DH. Tour advertisements may include transport or other services and are not the admission tariff. Check your eligibility and current total on the ministry platform."
       ],
       [
-        "Does the illustration show the real cave?",
-        "No. It is an original abstract graphic, not a documentary photo or a plan. Use official sources to assess the actual site; the graphic cannot establish the opening’s shape, access or facilities."
+        "Is this the official site for the caves?",
+        "No. This is an independent, unofficial guide. Tickets and hours are published on the ministry platform and on-site arrangements are handled by the operator. Confirm details on the official platform before travelling."
       ],
       [
         "Is there a step-free route or guaranteed parking?",
@@ -324,6 +339,11 @@ export const content: Record<Locale, Content> = {
     "introKicker": "Ce qui la rend unique",
     "introTitle": "Un site calcaire protégé sur la côte atlantique",
     "introBody": "La billetterie du ministère situe les grottes d’Hercule dans le massif du cap Spartel, à environ 14 km de Tanger. Elle décrit des cavernes calcaires sombres et humides, ouvertes sur l’océan. Le récit lié à Hercule relève de la mythologie grecque, et non d’une explication démontrée de leur formation.",
+    "managementKicker": "À propos du site et de sa gestion",
+    "managementTitle": "Qui gère les grottes d’Hercule ?",
+    "managementBody1": "Les catégories d’entrée, les tarifs et les horaires sont publiés sur la billetterie officielle du ministère de la Jeunesse, de la Culture et de la Communication, tandis que l’accueil et les modalités d’entrée sur place relèvent de l’exploitant du site.",
+    "managementBody2": "Les grottes se trouvent sur la côte atlantique du massif du cap Spartel, à environ 14 km de Tanger. Les sources officielles décrivent des cavernes calcaires sombres et humides avec une ouverture vers l’océan, et le lieu est largement associé à la légende d’Hercule. C’est aujourd’hui l’une des étapes les plus connues du littoral tangérois.",
+    "managementNote": "Horaires et catégories peuvent changer : confirmez-les sur la plateforme officielle avant le départ.",
     "factOpen": "09:00",
     "factOpenSub": "Début des horaires publiés",
     "factClose": "17:00",
@@ -390,8 +410,8 @@ export const content: Record<Locale, Content> = {
         "Catégories officielles : adulte marocain ou résident 30 DH ; enfant marocain ou résident de 7 à 13 ans 10 DH ; adulte étranger 80 DH ; enfant étranger de 7 à 13 ans 40 DH. Les publicités d’excursions peuvent inclure transport et services ; elles ne sont pas le tarif d’entrée. Vérifiez catégorie et montant sur la plateforme officielle."
       ],
       [
-        "Le dessin représente-t-il la grotte réelle ?",
-        "Non. C’est une création graphique abstraite, pas une photographie documentaire ni un plan. Consultez les sources officielles pour connaître le site réel ; le dessin ne démontre ni forme exacte, ni accès, ni équipements."
+        "S’agit-il du site officiel des grottes ?",
+        "Non. Ce guide est indépendant et non officiel. Billets et horaires sont publiés sur la plateforme du ministère et les modalités sur place relèvent de l’exploitant. Vérifiez sur la plateforme officielle avant le départ."
       ],
       [
         "Le parcours est-il sans marches et le parking garanti ?",
@@ -444,6 +464,11 @@ export const content: Record<Locale, Content> = {
     "introKicker": "Lo que las hace únicas",
     "introTitle": "Una cueva caliza protegida en la costa atlántica",
     "introBody": "La plataforma de entradas del ministerio sitúa las Cuevas de Hércules en el macizo del cabo Espartel, a unos 14 km de Tánger. Describe cavernas calizas oscuras y húmedas con una abertura al océano. La relación con Hércules pertenece a la mitología griega, no a una explicación demostrada de su formación.",
+    "managementKicker": "Sobre el lugar y su gestión",
+    "managementTitle": "¿Quién gestiona las Cuevas de Hércules?",
+    "managementBody1": "Las categorías de entrada, las tarifas y el horario se publican en la plataforma oficial de entradas del Ministerio de Juventud, Cultura y Comunicación de Marruecos, mientras que la recepción y las condiciones de acceso en el lugar dependen del operador del sitio.",
+    "managementBody2": "Las cuevas están en la costa atlántica del macizo del cabo Espartel, a unos 14 km de Tánger. Las fuentes oficiales describen cavernas calcáreas oscuras y húmedas con una abertura hacia el océano, y el lugar se asocia ampliamente con la leyenda de Hércules. Hoy es una de las paradas más conocidas de la costa de Tánger.",
+    "managementNote": "Los horarios y las categorías pueden cambiar: confirmalos en la plataforma oficial antes de viajar.",
     "factOpen": "09:00",
     "factOpenSub": "Inicio del horario publicado",
     "factClose": "17:00",
@@ -510,8 +535,8 @@ export const content: Record<Locale, Content> = {
         "Categorías oficiales: adulto marroquí o residente 30 DH; niño marroquí o residente de 7 a 13 años 10 DH; adulto extranjero 80 DH; niño extranjero de 7 a 13 años 40 DH. Los anuncios de tours pueden incluir transporte y servicios; no son la tarifa de entrada. Confirmá categoría e importe en la plataforma oficial."
       ],
       [
-        "¿La ilustración muestra la cueva real?",
-        "No. Es un gráfico abstracto original, no una fotografía documental ni un plano. Consultá fuentes oficiales para conocer el lugar real; el dibujo no demuestra la forma exacta de la abertura, accesos o instalaciones."
+        "¿Es este el sitio oficial de las cuevas?",
+        "No. Esta es una guía independiente y no oficial. Las entradas y los horarios se publican en la plataforma del ministerio y las condiciones en el lugar dependen del operador. Confirmá los datos en la plataforma oficial antes de viajar."
       ],
       [
         "¿Hay una ruta sin escalones y estacionamiento garantizado?",

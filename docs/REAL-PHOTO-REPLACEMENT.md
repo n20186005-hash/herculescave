@@ -1,3 +1,3 @@
 # Visual scope
 
-The current candidate uses an original, expressly non-documentary vector illustration. It does not require a real-photo substitution to satisfy that representation. Future photographs would require exact source identity, per-file photographer license/attribution/date/modifications, review of deletion/right warnings and relevant subject rights before publishing. No proposed Commons license covers the removed AI images.
+The guide presents locally hosted images of Hercules Caves and the surrounding Atlantic coast. Images are illustrative of a visit and do not replace official information on hours, admission or access; check the official ministry platform before travelling.
