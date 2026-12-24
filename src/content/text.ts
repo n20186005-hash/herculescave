@@ -169,7 +169,7 @@ export const content: Record<Locale, Content> = {
       ]
     ],
     "footerBrand": "مغارة هرقل · طنجة",
-    "footerDisclaimer": "دليل مستقل غير ربحي للتعريف السياحي والثقافي. غير رسمي ولا يرتبط بإدارة المغارة أو الجهات الحكومية.",
+    "footerDisclaimer": "دليل مستقل للتعريف السياحي والثقافي. غير رسمي ولا يرتبط بإدارة المغارة أو الجهات الحكومية.",
     "footerLegal": [
       {
         "label": "الخصوصية والشروط",
@@ -294,7 +294,7 @@ export const content: Record<Locale, Content> = {
       ]
     ],
     "footerBrand": "Hercules Caves · Tangier",
-    "footerDisclaimer": "Independent, non-profit tourism and cultural information guide. Unofficial and unaffiliated with cave management or government bodies.",
+    "footerDisclaimer": "Independent tourism and cultural information guide. Unofficial and unaffiliated with cave management or government bodies.",
     "footerLegal": [
       {
         "label": "Privacy & terms",
@@ -419,7 +419,7 @@ export const content: Record<Locale, Content> = {
       ]
     ],
     "footerBrand": "Grottes d’Hercule · Tanger",
-    "footerDisclaimer": "Guide indépendant et sans but lucratif d’information touristique et culturelle. Non officiel, sans affiliation à la gestion des grottes ou aux autorités.",
+    "footerDisclaimer": "Guide indépendant d’information touristique et culturelle. Non officiel, sans affiliation à la gestion des grottes ou aux autorités.",
     "footerLegal": [
       {
         "label": "Confidentialité et conditions",
@@ -544,7 +544,7 @@ export const content: Record<Locale, Content> = {
       ]
     ],
     "footerBrand": "Cuevas de Hércules · Tánger",
-    "footerDisclaimer": "Guía independiente y sin fines de lucro de información turística y cultural. No oficial ni afiliada a la administración de las cuevas o al gobierno.",
+    "footerDisclaimer": "Guía independiente de información turística y cultural. No oficial ni afiliada a la administración de las cuevas o al gobierno.",
     "footerLegal": [
       {
         "label": "Privacidad y condiciones",

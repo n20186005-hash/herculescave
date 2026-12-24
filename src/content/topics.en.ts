@@ -111,7 +111,7 @@ export const enTopics: Record<string, TopicContent> = {
     faqs: [
       ['How much is admission?', '30 DH Moroccan/resident adult, 10 DH Moroccan/resident child 7–13, 80 DH foreign adult, 40 DH foreign child 7–13, per the official platform checked 4 November 2026. Confirm before paying.'],
       ['What are the opening hours?', 'The official platform publishes 09:00–17:00. A Google Maps snapshot from 29 October 2026 showed 11:00. Check the official page for your date; holiday and Ramadan arrangements are not clearly published.'],
-      ['Is this an official website?', 'No. This is an independent, non-profit visitor guide. It is not cave management, does not sell tickets and is not affiliated with government bodies.'],
+      ['Is this an official website?', 'No. This is an independent visitor guide. It is not cave management, does not sell tickets and is not affiliated with government bodies.'],
       ['Can I see photos of the caves here?', 'Yes. The gallery shows the caves and the Atlantic coast. Check the official platform for current visit arrangements before travelling.']
     ]
   },

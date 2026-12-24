@@ -63,7 +63,7 @@ export const esTopics: Record<string, TopicContent> = {
     faqs: [
       ['¿Cuánto cuesta la entrada?', '30 DH para adulto marroquí o residente, 10 DH para niño marroquí o residente de 7 a 13 años, 80 DH para adulto extranjero y 40 DH para niño extranjero de 7 a 13 años, según la plataforma oficial revisada el 4 de noviembre de 2026.'],
       ['¿Cuál es el horario?', 'La plataforma oficial publica 09:00–17:00. Una consulta a Google Maps del 29 de octubre de 2026 indicaba 11:00. Verificá para tu fecha; las disposiciones para festivos y Ramadán no están claramente publicadas.'],
-      ['¿Es este un sitio oficial?', 'No. Esta es una guía turística independiente y sin fines de lucro. No representa a la administración de las cuevas, no vende entradas y no está afiliada a organismos públicos.'],
+      ['¿Es este un sitio oficial?', 'No. Esta es una guía turística independiente. No representa a la administración de las cuevas, no vende entradas y no está afiliada a organismos públicos.'],
       ['¿Puedo ver fotos de las cuevas aquí?', 'Sí. La galería muestra las cuevas y la costa atlántica. Confirmá las condiciones de visita en la plataforma oficial antes de viajar.']
     ]
   },

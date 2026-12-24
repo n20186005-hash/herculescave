@@ -111,7 +111,7 @@ export const frTopics: Record<string, TopicContent> = {
     faqs: [
       ['Quel est le tarif d’entrée ?', '30 DH pour un adulte marocain ou résident, 10 DH pour un enfant marocain ou résident de 7 à 13 ans, 80 DH pour un adulte étranger et 40 DH pour un enfant étranger de 7 à 13 ans, selon la plateforme officielle vérifiée le 4 novembre 2026.'],
       ['Quels sont les horaires ?', 'La plateforme officielle publie 09:00–17:00. Un relevé Google Maps du 29 octobre 2026 indiquait 11:00. Vérifiez pour votre date ; les dispositions pour les fêtes et le Ramadan ne sont pas clairement publiées.'],
-      ['S’agit-il d’un site officiel ?', 'Non. Ce guide touristique indépendant et sans but lucratif ne représente pas la gestion du site, ne vend pas de billets et n’est affilié à aucune autorité.'],
+      ['S’agit-il d’un site officiel ?', 'Non. Ce guide touristique indépendant ne représente pas la gestion du site, ne vend pas de billets et n’est affilié à aucune autorité.'],
       ['Peut-on voir des photos des grottes ici ?', 'Oui. La galerie présente les grottes et la côte atlantique. Vérifiez les modalités de visite sur la plateforme officielle avant le départ.']
     ]
   },
