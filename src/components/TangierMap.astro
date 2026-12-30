@@ -1,0 +1,134 @@
+---
+import { basePath, locales, langLabel, dir, type Locale } from '../i18n';
+import { visitor } from '../content/visitor';
+import { guide } from '../content/tangier-map';
+import { official, names } from '../data/site';
+
+interface Props { locale: Locale }
+const { locale } = Astro.props;
+const t = guide[locale];
+const home = basePath(locale);
+const url = (l: Locale) => new URL(basePath(l) + 'tangier-travel-map/', Astro.site).href;
+const ticket = locale === 'ar' ? 'https://e-services.minculture.gov.ma/ar/tickets/grottes-dhercule'
+  : locale === 'fr' ? official.ticketUrlFr : official.ticketUrlEn;
+const tourUrl = 'https://affiliate.klook.com/redirect?aid=151255&aff_adid=1723203&k_site=https%3A%2F%2Fwww.klook.com%2Factivity%2F220216-tangier-cape-spartel-hercules-caves-half-day-tour%2F';
+const pins = [[156,131],[191,104],[162,72],[104,92],[35,68],[55,210],[40,151],[221,141],[241,184],[255,97],[53,292],[26,364]];
+const links: Record<number,string> = { 5:'cap-spartel-route', 6:'inside-the-caves', 7:'achakkar-beach' };
+const walk = t.modes[0], car = t.modes[1], start = t.modes[2];
+const stop = (id:number, at:string, mode:string, transfer:string, stay:string) =>
+  ({id, at, mode, transfer, stay, name:t.places[id-1]});
+const routes = [
+  {color:'#963615', line:'M156 131 L191 104 L162 72', duration:'2–3', stops:[
+    stop(1,'09:00',start,'','20–30'), stop(2,'09:40',walk,'5–15','20–30'), stop(3,'10:30',walk,'10–20','35–50')]},
+  {color:'#11654c', line:'M104 92 Q77 57 35 68 Q99 137 55 210', duration:'4–5', stops:[
+    stop(4,'09:00',car,'15–30','45–60'), stop(5,'10:30',car,'15–30','20–30'), stop(6,'11:30',car,'10–25','30–50')]},
+  {color:'#084d99', line:'M35 68 L40 151 L55 210', duration:'3–4', stops:[
+    stop(5,'09:00',car,'25–45','20–30'), stop(7,'09:50',car,'10–20','25–40'), stop(6,'10:45',car,'5–15','30–50')]},
+  {color:'#813675', line:'M221 141 L241 184 L255 97', duration:'3–4', stops:[
+    stop(8,'09:00',car,'5–15','20–30'), stop(9,'09:45',walk,'5–15','30–45'), stop(10,'11:15',walk,'25–45','20–35')]},
+  {color:'#865600', line:'M55 210 Q77 245 53 292 L26 364', duration:'6–8', stops:[
+    stop(6,'09:30',car,'30–50','30–50'), stop(11,'11:30',car,'40–70','25–40'), stop(12,'12:40',car,'15–30','120–180')]}
+];
+---
+<!doctype html>
+<html lang={locale} dir={dir[locale]}>
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>{t.title}</title>
+  <meta name="description" content={t.description} />
+  <meta property="og:title" content={t.heading} />
+  <meta property="og:url" content={url(locale)} />
+  <link rel="canonical" href={url(locale)} />
+  {locales.map(l => <link rel="alternate" hreflang={l} href={url(l)} />)}
+  <link rel="alternate" hreflang="x-default" href={url('ar')} />
+</head>
+<body>
+<main>
+  <nav><a href={home}>{names[locale]}</a>
+    {locales.map(l => <a lang={l} hreflang={l} aria-current={locale===l?'page':undefined} href={url(l)}>{langLabel[l]}</a>)}
+  </nav>
+  <h1>{t.heading}</h1>
+  <p>{t.lead}</p>
+  <div class="overview">
+    <figure>
+      <svg viewBox="0 0 276 390" role="img" aria-label={t.caption} direction="ltr">
+        <rect width="276" height="390" fill="#c8ebef"/>
+        <path fill="#fff2d5" d="M0 390 Q52 278 30 185 L17 50 Q86 73 163 50 C205 50 213 157 239 157 Q257 155 276 54 V390Z"/>
+        <path stroke="#5c919c" fill="none" stroke-width="2" d="M17 24q7 6 14 0t14 0t14 0 M7 241q6 5 12 0t12 0 M180 21q6 5 12 0t12 0"/>
+        <g fill="#286d53"><path d="M89 150l9-25 9 25h-7v9h-4v-9z M107 139l8-22 8 22h-6v8h-4v-8z"/></g>
+        <path d="M85 220q16-45 47 0h-14q-7-24-17 0z" fill="#896347"/>
+        <g stroke="#ae9157" stroke-width="2" fill="none">
+          <path d="M102 305q66-40 156 0M94 318q72-40 164 0M86 331q80-40 172 0"/>
+        </g>
+        <path d="M223 259l8-27 8 27-8-6z" fill="#163544"/>
+        <text x="231" y="227" text-anchor="middle">N</text>
+        {routes.map(r => <path d={r.line} fill="none" stroke={r.color} stroke-width="4" stroke-dasharray="7 5"/>)}
+        {pins.map(([x,y],i) => <g>
+          <circle cx={x} cy={y} r="16" fill="#fff" stroke="#163544" stroke-width="2"/>
+          <text x={x} y={y+6} text-anchor="middle">{i+1}</text>
+        </g>)}
+      </svg>
+      <figcaption>{t.caption}</figcaption>
+    </figure>
+    <div>
+      {routes.map((r,i) => <a class="legend" style={{borderColor:r.color}} href={'#route-'+i}>{t.routes[i]} · <bdi>{r.duration} {t.hours}</bdi></a>)}
+      <div class="index">{t.places.map((name,i) => <a href={'#pin-'+(i+1)}><b>{i+1}</b> {name}</a>)}</div>
+    </div>
+  </div>
+  <p>{t.timing}</p>
+  <nav>
+    <a href={ticket}>{t.tickets} ↗</a>
+    <a href={home+'opening-hours/'}>{t.opening}</a>
+    <a href={home+'taxi-guide/'}>{t.taxi}</a>
+    <a href={home+'with-kids/'}>{t.kids}</a>
+  </nav>
+  {routes.map((r,i) => <section id={'route-'+i} style={{borderColor:r.color}}>
+    <h2>{t.routes[i]} · <bdi>{r.duration} {t.hours}</bdi></h2>
+    <p>{t.notes[i]}</p>
+    {r.stops.map(s => <div class="stop" id={routes.findIndex(other=>other.stops.some(o=>o.id===s.id))===i?'pin-'+s.id:undefined}>
+      <strong><b>{s.id}</b> {links[s.id]?<a href={home+links[s.id]+'/'}>{s.name}</a>:s.name}</strong>
+      <span><bdi>{s.at}</bdi> · {s.mode} {s.transfer && <bdi>{s.transfer} {t.min}</bdi>} · {t.visit} <bdi>{s.stay} {t.min}</bdi></span>
+    </div>)}
+    {i === 2 && <aside class="tour">
+      <p>{t.tour.description}</p>
+      <a class="tour-link" href={tourUrl} target="_blank" rel="sponsored noopener" referrerpolicy="no-referrer" aria-describedby="tour-disclosure">{t.tour.label} ↗</a>
+      <p id="tour-disclosure">{t.tour.disclosure} <a href={home+'information/#klook'}>{visitor[locale].legalTitle}</a></p>
+      <p>{t.tour.independent} <a href={ticket}>{t.tickets} ↗</a></p>
+    </aside>}
+  </section>)}
+  <h2>{t.tips}</h2><p>{t.advice}</p><p>{t.safety}</p>
+  <nav><a href={official.tourismUrl}>{t.tourism} ↗</a>
+    <a href="https://www.gov.uk/foreign-travel-advice/morocco/getting-help">{t.emergency} ↗</a></nav>
+  <h2>{t.questions}</h2>
+  {t.faq.map(item=><details><summary>{item.q}</summary><p>{item.a}</p></details>)}
+  <footer>{t.brand} · <a href={home}>{names[locale]}</a></footer>
+</main>
+</body>
+</html>
+<style>
+  body{margin:0;background:#faf6ec;color:#163544;font:1.08rem/1.65 system-ui,sans-serif}
+  main{max-width:58rem;margin:auto;padding:1rem;overflow-wrap:anywhere}
+  a{color:#075d64;text-underline-offset:.2em}
+  nav,.stop{display:flex;flex-wrap:wrap;align-items:center;gap:.5rem 1.25rem}
+  nav a,.index a{padding-block:.55rem}
+  h1,h2{line-height:1.28;text-wrap:balance}
+  h1{font-size:clamp(2rem,6vw,3.7rem);max-width:23ch}
+  figure{margin:0;max-width:24rem}
+  svg{width:100%;display:block;border-radius:1rem}
+  text{font:bold 18px system-ui;fill:#163544}
+  figcaption,footer{padding-block:1rem}
+  .overview,.index{display:grid;gap:1rem}
+  .index{grid-template-columns:repeat(auto-fit,minmax(min(100%,13rem),1fr));gap:0 .7rem}
+  .legend{display:block;border-inline-start:.5rem dashed;padding:.55rem 1rem;margin-bottom:.4rem;background:white;font-weight:700}
+  section{margin-block:2rem;padding:clamp(.8rem,3vw,2rem);border-radius:1rem;background:white;border-top:.4rem solid}
+  .stop,details{border-top:1px solid #d2d8d0;padding-block:.8rem;justify-content:space-between}
+  b{background:#163544;color:white;border-radius:50%;display:inline-grid;place-items:center;width:2rem;height:2rem;font-size:1rem}
+  .tour{border-top:2px solid #075d64;margin-block-start:1rem}
+  .tour-link{display:grid;place-items:center;box-sizing:border-box;width:100%;min-height:64px;padding:.85rem 1rem;background:#063e42;color:#fff;font-weight:800;text-align:center;border-radius:.65rem}
+  .tour-link:hover,.tour-link:focus-visible{background:#10283c}
+  #tour-disclosure{font-size:1rem;margin-block-start:.65rem}
+  summary{cursor:pointer;font-weight:bold}
+  :focus-visible,:target{outline:3px solid #a44412;outline-offset:3px}
+  @media(min-width:46rem){.overview{grid-template-columns: minmax(18rem,2fr) 3fr}}
+</style>

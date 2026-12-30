@@ -1,4 +1,5 @@
 ---
+import { guide as tangierGuide } from '../content/tangier-map';
 import BaseLayout from '../layouts/BaseLayout.astro';
 import type { Locale } from '../i18n';
 import { basePath } from '../i18n';
@@ -155,6 +156,12 @@ const showIllustration = ['photo-guide', 'photography-spots', 'africa-shaped-ope
           ))}
         </div>
       </section>
+    )}
+
+    {topic.group === 'routes' && (
+      <a class="card related-card mt-8 block rounded-3xl p-6 text-lg font-bold underline" href={topicPath(locale, 'tangier-travel-map')}>
+        {tangierGuide[locale].heading}
+      </a>
     )}
 
     <aside class="card topic-sources mt-14 rounded-3xl p-6 md:p-8">
